@@ -1,13 +1,17 @@
 import React from 'react';
 
-export const Badge = ({ children, variant = 'emerald', size = 'md', className = '' }) => {
+export const Badge = ({ children, variant = 'forest', size = 'md', className = '' }) => {
   const variantStyles = {
-    emerald: 'bg-emerald-50 text-emerald-700 border-emerald-200/80',
-    amber: 'bg-amber-50 text-amber-800 border-amber-200/80',
-    teal: 'bg-teal-50 text-teal-700 border-teal-200/80',
+    forest: 'bg-forest-50 text-forest-800 border-forest-200/80',
+    emerald: 'bg-forest-50 text-forest-800 border-forest-200/80',
+    amber: 'bg-honey-50 text-honey-800 border-honey-200/80',
+    honey: 'bg-honey-50 text-honey-800 border-honey-200/80',
+    terracotta: 'bg-terracotta-50 text-terracotta-800 border-terracotta-200/80',
+    teal: 'bg-forest-50 text-forest-700 border-forest-200/80',
     rose: 'bg-rose-50 text-rose-700 border-rose-200/80',
-    indigo: 'bg-indigo-50 text-indigo-700 border-indigo-200/80',
-    slate: 'bg-slate-100 text-slate-700 border-slate-200',
+    indigo: 'bg-forest-50 text-forest-800 border-forest-200/80',
+    slate: 'bg-sand-100 text-sand-800 border-sand-200',
+    sand: 'bg-sand-100 text-sand-800 border-sand-200',
   };
 
   const sizeStyles = {
@@ -18,7 +22,7 @@ export const Badge = ({ children, variant = 'emerald', size = 'md', className = 
 
   return (
     <span
-      className={`inline-flex items-center gap-1.5 font-semibold rounded-full border shadow-xs ${variantStyles[variant] || variantStyles.emerald} ${sizeStyles[size]} ${className}`}
+      className={`inline-flex items-center gap-1.5 font-bold rounded-full border shadow-2xs ${variantStyles[variant] || variantStyles.forest} ${sizeStyles[size]} ${className}`}
     >
       {children}
     </span>

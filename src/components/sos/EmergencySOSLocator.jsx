@@ -24,36 +24,36 @@ export const EmergencySOSLocator = () => {
   return (
     <div className="space-y-6">
       {/* High Visibility Emergency Header */}
-      <div className="p-6 sm:p-8 bg-gradient-to-r from-rose-600 via-rose-700 to-rose-900 rounded-3xl text-white shadow-xl shadow-rose-900/10">
+      <div className="p-6 sm:p-8 rounded-3xl bg-sand-900 text-white shadow-warm-xl border border-sand-700">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
-          <div>
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/20 text-xs font-black uppercase tracking-wider mb-2">
-              <AlertOctagon className="w-4 h-4 animate-pulse" />
+          <div className="space-y-2">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-rose-500/20 text-rose-300 text-xs font-black uppercase tracking-wider border border-rose-500/30">
+              <AlertOctagon className="w-4 h-4 animate-pulse text-rose-400" />
               <span>24/7 Rapid Veterinary Emergency Dispatch</span>
             </div>
-            <h1 className="text-2xl sm:text-3xl font-black tracking-tight">
-              Trauma Centers & Emergency Hospital Locator
+            <h1 className="text-2xl sm:text-3xl font-black tracking-tight text-white">
+              Trauma Centers & 24/7 Hospital Locator
             </h1>
-            <p className="text-xs sm:text-sm text-rose-100 max-w-2xl mt-1">
-              Immediate triage access for {activePet?.name}. Call ahead so clinical teams can prep oxygen chambers, blood products, and emergency ICU suites.
+            <p className="text-xs sm:text-sm text-sand-300 max-w-2xl">
+              Immediate triage access for {activePet?.name}. Call ahead so clinical surgical teams can prep oxygen chambers, antivenom, and critical care units before arrival.
             </p>
           </div>
 
-          <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+          <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0">
             <button
               onClick={() => setIsFirstAidModalOpen(true)}
-              className="flex items-center justify-center gap-2 px-4 py-3 bg-white text-rose-700 hover:bg-rose-50 text-xs font-black rounded-xl shadow-md transition-all cursor-pointer"
+              className="flex items-center justify-center gap-2 px-4 py-3 bg-sand-800 hover:bg-sand-700 text-white text-xs font-bold rounded-2xl border border-sand-600 shadow-warm-xs transition-all cursor-pointer"
             >
-              <HelpCircle className="w-4 h-4" />
-              <span>Pet First Aid & Poison Guide</span>
+              <HelpCircle className="w-4 h-4 text-honey-400" />
+              <span>First Aid Protocols</span>
             </button>
 
             <a
               href="tel:18002221222"
-              className="flex items-center justify-center gap-2 px-5 py-3 bg-rose-950/80 hover:bg-rose-950 text-white text-xs font-black rounded-xl border border-rose-400/40 shadow-md transition-all text-center"
+              className="flex items-center justify-center gap-2 px-5 py-3 bg-rose-600 hover:bg-rose-700 text-white text-xs font-black rounded-2xl shadow-warm-md transition-all text-center"
             >
-              <PhoneCall className="w-4 h-4 text-rose-300" />
-              <span>Poison Control: (800) 222-1222</span>
+              <PhoneCall className="w-4 h-4" />
+              <span>Poison Hotline: (800) 222-1222</span>
             </a>
           </div>
         </div>
@@ -62,18 +62,18 @@ export const EmergencySOSLocator = () => {
       {/* Emergency Clinics List */}
       <div className="space-y-4">
         <div className="flex items-center justify-between">
-          <h3 className="text-base font-bold text-slate-900 flex items-center gap-2">
+          <h3 className="text-base font-bold text-sand-900 flex items-center gap-2">
             <MapPin className="w-4 h-4 text-rose-600" />
             <span>Verified 24/7 Emergency Care Clinics Near Springfield, OR</span>
           </h3>
-          <span className="text-xs text-slate-400 font-semibold">Triage GPS Radius: 5 miles</span>
+          <span className="text-xs text-sand-400 font-semibold">Triage GPS Radius: 5 miles</span>
         </div>
 
         <div className="grid grid-cols-1 gap-4">
           {emergencyClinics.map((clinic) => (
             <div
               key={clinic.id}
-              className="p-6 bg-white rounded-3xl border border-slate-200/80 hover:border-rose-300 shadow-xs hover:shadow-md transition-all flex flex-col lg:flex-row lg:items-center justify-between gap-6"
+              className="p-6 bg-white rounded-3xl border border-sand-200 hover:border-rose-300 shadow-warm-xs hover:shadow-warm-sm transition-all flex flex-col lg:flex-row lg:items-center justify-between gap-6"
             >
               <div className="space-y-3 flex-1">
                 {/* Status & Trauma Badges */}
@@ -81,11 +81,11 @@ export const EmergencySOSLocator = () => {
                   <span
                     className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-black ${
                       clinic.isOpen24
-                        ? 'bg-emerald-100 text-emerald-800 border border-emerald-300'
-                        : 'bg-amber-100 text-amber-900 border border-amber-300'
+                        ? 'bg-forest-50 text-forest-800 border border-forest-200'
+                        : 'bg-honey-50 text-honey-900 border border-honey-200'
                     }`}
                   >
-                    <span className="w-2 h-2 rounded-full bg-emerald-600 animate-pulse" />
+                    <span className="w-2 h-2 rounded-full bg-forest-600 animate-pulse" />
                     {clinic.status}
                   </span>
 
@@ -93,19 +93,19 @@ export const EmergencySOSLocator = () => {
                     {clinic.traumaLevel}
                   </span>
 
-                  <span className="text-xs font-bold text-slate-500 flex items-center gap-1">
-                    <Clock className="w-3.5 h-3.5 text-slate-400" />
+                  <span className="text-xs font-bold text-sand-500 flex items-center gap-1">
+                    <Clock className="w-3.5 h-3.5 text-sand-400" />
                     {clinic.waitTime}
                   </span>
                 </div>
 
                 {/* Clinic Name and Address */}
                 <div>
-                  <h4 className="text-lg font-bold text-slate-900">{clinic.name}</h4>
-                  <p className="text-xs text-slate-600 font-medium flex items-center gap-1.5 mt-1">
-                    <MapPin className="w-3.5 h-3.5 text-slate-400 shrink-0" />
+                  <h4 className="text-base sm:text-lg font-bold text-sand-900">{clinic.name}</h4>
+                  <p className="text-xs text-sand-600 font-medium flex items-center gap-1.5 mt-1">
+                    <MapPin className="w-3.5 h-3.5 text-sand-400 shrink-0" />
                     <span>{clinic.address}</span>
-                    <span className="font-bold text-emerald-700">({clinic.distance})</span>
+                    <span className="font-bold text-forest-700">({clinic.distance})</span>
                   </p>
                 </div>
 
@@ -114,7 +114,7 @@ export const EmergencySOSLocator = () => {
                   {clinic.specialties.map((spec, i) => (
                     <span
                       key={i}
-                      className="px-2.5 py-0.5 rounded-lg bg-slate-100 text-slate-700 text-[11px] font-semibold"
+                      className="px-2.5 py-0.5 rounded-lg bg-sand-100 text-sand-700 text-[11px] font-semibold"
                     >
                       ✓ {spec}
                     </span>
@@ -122,11 +122,11 @@ export const EmergencySOSLocator = () => {
                 </div>
               </div>
 
-              {/* Action Buttons: Direct Call & Google Maps Directions */}
-              <div className="flex flex-col sm:flex-row lg:flex-col gap-2.5 shrink-0 min-w-[200px]">
+              {/* Action Buttons: Phone & Maps */}
+              <div className="flex flex-col sm:flex-row items-stretch gap-2.5 shrink-0">
                 <a
                   href={`tel:${clinic.phone}`}
-                  className="flex items-center justify-center gap-2 py-3 px-5 bg-rose-600 hover:bg-rose-700 text-white text-xs font-black rounded-xl shadow-xs transition-colors cursor-pointer text-center"
+                  className="flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold shadow-warm-xs transition-colors"
                 >
                   <PhoneCall className="w-4 h-4" />
                   <span>Call Hospital: {clinic.phone}</span>
@@ -136,11 +136,10 @@ export const EmergencySOSLocator = () => {
                   href={clinic.mapsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center justify-center gap-2 py-3 px-5 bg-slate-900 hover:bg-slate-800 text-white text-xs font-black rounded-xl shadow-xs transition-colors cursor-pointer text-center"
+                  className="flex items-center justify-center gap-2 px-4 py-3 rounded-2xl border border-sand-300 hover:bg-sand-100 text-sand-800 text-xs font-bold transition-colors"
                 >
-                  <Navigation className="w-4 h-4 text-emerald-400" />
-                  <span>Get Directions (Maps)</span>
-                  <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
+                  <Navigation className="w-4 h-4 text-forest-700" />
+                  <span>GPS Directions</span>
                 </a>
               </div>
             </div>

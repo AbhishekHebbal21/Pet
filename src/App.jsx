@@ -4,10 +4,16 @@ import { Navbar } from './components/layout/Navbar';
 import { Sidebar } from './components/layout/Sidebar';
 import { Footer } from './components/layout/Footer';
 import { Toast } from './components/common/Toast';
+import { CommandPaletteModal } from './components/common/CommandPaletteModal';
+import { EditPetModal } from './components/dashboard/EditPetModal';
+import { PetIdCardModal } from './components/dashboard/PetIdCardModal';
 import { PetHeroCard } from './components/dashboard/PetHeroCard';
 import { QuickStatsRow } from './components/dashboard/QuickStatsRow';
+import { DailyCarePreview } from './components/dashboard/DailyCarePreview';
 import { UpcomingSummary } from './components/dashboard/UpcomingSummary';
 import { RecentHealthFeed } from './components/dashboard/RecentHealthFeed';
+import { DailyRoutineTracker } from './components/routine/DailyRoutineTracker';
+import { NutritionAndTriage } from './components/nutrition/NutritionAndTriage';
 import { VaccinationTimeline } from './components/passport/VaccinationTimeline';
 import { MedicalRecordsLog } from './components/passport/MedicalRecordsLog';
 import { AppointmentBookingWizard } from './components/booking/AppointmentBookingWizard';
@@ -21,13 +27,13 @@ const MainAppContent = () => {
   const { activeTab, activePet } = usePetContext();
 
   const tabVariants = {
-    initial: { opacity: 0, y: 10 },
+    initial: { opacity: 0, y: 8 },
     animate: { opacity: 1, y: 0, transition: { duration: 0.22, ease: 'easeOut' } },
-    exit: { opacity: 0, y: -10, transition: { duration: 0.15 } },
+    exit: { opacity: 0, y: -8, transition: { duration: 0.15 } },
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-slate-50">
+    <div className="min-h-screen flex flex-col bg-sand-50 text-sand-900 selection:bg-forest-600 selection:text-white">
       {/* Sticky Header */}
       <Navbar />
 
@@ -49,6 +55,7 @@ const MainAppContent = () => {
             >
               <PetHeroCard />
               <QuickStatsRow />
+              <DailyCarePreview />
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
                 <UpcomingSummary />
                 <RecentHealthFeed />
@@ -56,7 +63,20 @@ const MainAppContent = () => {
             </motion.div>
           )}
 
-          {/* TAB 2: DIGITAL PET PASSPORT & MEDICAL HISTORY */}
+          {/* TAB 2: DAILY ROUTINE & CARE */}
+          {activeTab === 'routine' && (
+            <motion.div
+              key="routine"
+              variants={tabVariants}
+              initial="initial"
+              animate="animate"
+              exit="exit"
+            >
+              <DailyRoutineTracker />
+            </motion.div>
+          )}
+
+          {/* TAB 3: DIGITAL PET PASSPORT & MEDICAL HISTORY */}
           {activeTab === 'passport' && (
             <motion.div
               key="passport"
@@ -71,7 +91,20 @@ const MainAppContent = () => {
             </motion.div>
           )}
 
-          {/* TAB 3: APPOINTMENT BOOKING SIMULATOR */}
+          {/* TAB 4: NUTRITION, CALORIES & SYMPTOM TRIAGE */}
+          {activeTab === 'nutrition' && (
+            <motion.div
+              key="nutrition"
+              variants={tabVariants}
+              initial="initial"
+              animate="animate"
+              exit="exit"
+            >
+              <NutritionAndTriage />
+            </motion.div>
+          )}
+
+          {/* TAB 5: APPOINTMENT BOOKING SIMULATOR */}
           {activeTab === 'booking' && (
             <motion.div
               key="booking"
@@ -84,7 +117,7 @@ const MainAppContent = () => {
             </motion.div>
           )}
 
-          {/* TAB 4: COLLAR QR SIMULATOR */}
+          {/* TAB 6: COLLAR QR SIMULATOR */}
           {activeTab === 'lostfound' && (
             <motion.div
               key="lostfound"
@@ -97,7 +130,7 @@ const MainAppContent = () => {
             </motion.div>
           )}
 
-          {/* TAB 5: HEALTH & WEIGHT ANALYTICS */}
+          {/* TAB 7: HEALTH & WEIGHT ANALYTICS */}
           {activeTab === 'analytics' && (
             <motion.div
               key="analytics"
@@ -112,7 +145,7 @@ const MainAppContent = () => {
             </motion.div>
           )}
 
-          {/* TAB 6: 24/7 EMERGENCY SOS */}
+          {/* TAB 8: 24/7 EMERGENCY SOS */}
           {activeTab === 'sos' && (
             <motion.div
               key="sos"
@@ -126,6 +159,11 @@ const MainAppContent = () => {
           )}
         </AnimatePresence>
       </main>
+
+      {/* Global Interactive Modals */}
+      <CommandPaletteModal />
+      <EditPetModal />
+      <PetIdCardModal />
 
       {/* Global Notifications Toast */}
       <Toast />

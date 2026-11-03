@@ -6,6 +6,8 @@ import {
   initialWeightHistory,
   initialExpenses,
   initialAppointments,
+  initialDailyRoutines,
+  initialGrooming,
 } from '../data/mockPetData';
 
 const PetContext = createContext(null);
@@ -82,10 +84,33 @@ export const PetProvider = ({ children }) => {
     }
   });
 
-  // 8. Navigation & Global UI State
+  // 8. Daily Routines State (Feeding, Meds, Walks, Hydration)
+  const [dailyRoutines, setDailyRoutines] = useState(() => {
+    try {
+      const saved = localStorage.getItem('petpulse_daily_routines');
+      return saved ? JSON.parse(saved) : initialDailyRoutines;
+    } catch {
+      return initialDailyRoutines;
+    }
+  });
+
+  // 9. Grooming Tasks State
+  const [groomingTasks, setGroomingTasks] = useState(() => {
+    try {
+      const saved = localStorage.getItem('petpulse_grooming');
+      return saved ? JSON.parse(saved) : initialGrooming;
+    } catch {
+      return initialGrooming;
+    }
+  });
+
+  // 10. Navigation & Global Modals UI State
   const [activeTab, setActiveTab] = useState('dashboard');
   const [searchQuery, setSearchQuery] = useState('');
   const [toast, setToast] = useState(null);
+  const [isCommandPaletteOpen, setIsCommandPaletteOpen] = useState(false);
+  const [isEditPetModalOpen, setIsEditPetModalOpen] = useState(false);
+  const [isIdCardModalOpen, setIsIdCardModalOpen] = useState(false);
 
   // Sync to LocalStorage
   useEffect(() => {
@@ -116,6 +141,26 @@ export const PetProvider = ({ children }) => {
     localStorage.setItem('petpulse_appointments', JSON.stringify(appointments));
   }, [appointments]);
 
+  useEffect(() => {
+    localStorage.setItem('petpulse_daily_routines', JSON.stringify(dailyRoutines));
+  }, [dailyRoutines]);
+
+  useEffect(() => {
+    localStorage.setItem('petpulse_grooming', JSON.stringify(groomingTasks));
+  }, [groomingTasks]);
+
+  // Global Keyboard Shortcut: Cmd/Ctrl + K for Command Palette
+  useEffect(() => {
+    const handleKeyDown = (e) => {
+      if ((e.metaKey || e.ctrlKey) && e.key === 'k') {
+        e.preventDefault();
+        setIsCommandPaletteOpen((prev) => !prev);
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, []);
+
   // Derived current active pet
   const activePet = pets.find((p) => p.id === activePetId) || pets[0] || null;
 
@@ -133,6 +178,12 @@ export const PetProvider = ({ children }) => {
       ...petData,
       id: `pet-${Date.now()}`,
       status: 'Healthy',
+      neutered: petData.neutered !== undefined ? petData.neutered : true,
+      bcsScore: petData.bcsScore || 5,
+      activityLevel: petData.activityLevel || 'Moderate',
+      rabiesTagNumber: `TAG-${new Date().getFullYear()}-${Math.floor(1000 + Math.random() * 9000)}`,
+      microchipBarcode: petData.microchipId || `985141${Math.floor(100000000 + Math.random() * 900000000)}`,
+      temperament: petData.temperament || ['Friendly', 'Playful'],
       qrCodeId: `PULSE-${(petData.name || 'PET').toUpperCase()}-${Math.floor(10000 + Math.random() * 90000)}`,
       owner: petData.owner || {
         name: 'Vipin Sharma',
@@ -183,6 +234,30 @@ export const PetProvider = ({ children }) => {
       [newPet.id]: [
         { month: 'Current', food: 3500, vet: 1500, grooming: 1200, accessories: 800, total: 7000 },
       ],
+    }));
+
+    // Initialize routines for new pet
+    setDailyRoutines((prev) => ({
+      ...prev,
+      [newPet.id]: {
+        feeding: [
+          { id: `f-${Date.now()}-1`, meal: 'Morning Breakfast', time: '08:00 AM', portion: '1 cup', food: 'Standard Balanced Diet', completed: false },
+          { id: `f-${Date.now()}-2`, meal: 'Evening Dinner', time: '06:00 PM', portion: '1 cup', food: 'Standard Balanced Diet', completed: false },
+        ],
+        medications: [],
+        walks: [],
+        targetWalks: 2,
+        targetDistanceKm: 3.0,
+        hydration: { bowlsRefreshed: false, lastRefillTime: 'Pending' },
+      }
+    }));
+
+    setGroomingTasks((prev) => ({
+      ...prev,
+      [newPet.id]: [
+        { id: `gr-${Date.now()}-1`, title: 'Nail Trim', intervalDays: 21, lastDone: new Date().toISOString().split('T')[0], nextDue: new Date(Date.now() + 21 * 86400000).toISOString().split('T')[0], category: 'Nails' },
+        { id: `gr-${Date.now()}-2`, title: 'Coat Brushing & Bath', intervalDays: 14, lastDone: new Date().toISOString().split('T')[0], nextDue: new Date(Date.now() + 14 * 86400000).toISOString().split('T')[0], category: 'Coat' },
+      ]
     }));
 
     showToast(`Welcome! ${newPet.name} was successfully registered.`);
@@ -274,7 +349,6 @@ export const PetProvider = ({ children }) => {
   };
 
   const addExpense = (petId, category, amount) => {
-    const month = new Date().toLocaleDateString('en-US', { month: 'short' });
     setExpenses((prev) => {
       const currentList = prev[petId] || [];
       const updated = currentList.map((item, idx) => {
@@ -301,7 +375,7 @@ export const PetProvider = ({ children }) => {
       status: 'Confirmed',
     };
     setAppointments((prev) => [newAppt, ...prev]);
-    showToast(`Appointment booked for ${newAppt.date} at ${newAppt.time}! 🎉`);
+    showToast(`Appointment booked for ${newAppt.date} at ${newAppt.time}! 🗓️`);
   };
 
   const cancelAppointment = (apptId) => {
@@ -309,6 +383,108 @@ export const PetProvider = ({ children }) => {
       prev.map((a) => (a.id === apptId ? { ...a, status: 'Cancelled' } : a))
     );
     showToast('Appointment cancelled.', 'info');
+  };
+
+  // Daily Routine Handlers
+  const toggleFeedingDone = (mealId) => {
+    setDailyRoutines((prev) => {
+      const petRoutines = prev[activePetId] || { feeding: [], medications: [], walks: [], hydration: {} };
+      const updatedFeeding = (petRoutines.feeding || []).map((m) => {
+        if (m.id === mealId) {
+          const nextCompleted = !m.completed;
+          return {
+            ...m,
+            completed: nextCompleted,
+            timestamp: nextCompleted ? new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) : undefined,
+          };
+        }
+        return m;
+      });
+      return {
+        ...prev,
+        [activePetId]: { ...petRoutines, feeding: updatedFeeding }
+      };
+    });
+    showToast('Meal status logged!');
+  };
+
+  const toggleMedicationDone = (medId) => {
+    setDailyRoutines((prev) => {
+      const petRoutines = prev[activePetId] || { feeding: [], medications: [], walks: [], hydration: {} };
+      const updatedMeds = (petRoutines.medications || []).map((m) => {
+        if (m.id === medId) {
+          const nextTaken = !m.taken;
+          return {
+            ...m,
+            taken: nextTaken,
+            streak: nextTaken ? (m.streak || 0) + 1 : Math.max(0, (m.streak || 1) - 1),
+          };
+        }
+        return m;
+      });
+      return {
+        ...prev,
+        [activePetId]: { ...petRoutines, medications: updatedMeds }
+      };
+    });
+    showToast('Medication logged!');
+  };
+
+  const addWalkEntry = (walkData) => {
+    setDailyRoutines((prev) => {
+      const petRoutines = prev[activePetId] || { feeding: [], medications: [], walks: [], hydration: {} };
+      const newWalk = {
+        ...walkData,
+        id: `walk-${Date.now()}`,
+        time: walkData.time || new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
+      };
+      return {
+        ...prev,
+        [activePetId]: {
+          ...petRoutines,
+          walks: [newWalk, ...(petRoutines.walks || [])]
+        }
+      };
+    });
+    showToast('Outdoor walk logged!');
+  };
+
+  const toggleHydrationDone = () => {
+    setDailyRoutines((prev) => {
+      const petRoutines = prev[activePetId] || { feeding: [], medications: [], walks: [], hydration: {} };
+      const currentStatus = petRoutines.hydration?.bowlsRefreshed;
+      return {
+        ...prev,
+        [activePetId]: {
+          ...petRoutines,
+          hydration: {
+            bowlsRefreshed: !currentStatus,
+            lastRefillTime: !currentStatus ? new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) : 'Pending'
+          }
+        }
+      };
+    });
+    showToast('Water bowls updated!');
+  };
+
+  const logGroomingDone = (taskId) => {
+    setGroomingTasks((prev) => {
+      const list = prev[activePetId] || [];
+      const updated = list.map((task) => {
+        if (task.id === taskId) {
+          const today = new Date().toISOString().split('T')[0];
+          const nextDueDate = new Date(Date.now() + (task.intervalDays || 14) * 86400000).toISOString().split('T')[0];
+          return {
+            ...task,
+            lastDone: today,
+            nextDue: nextDueDate,
+          };
+        }
+        return task;
+      });
+      return { ...prev, [activePetId]: updated };
+    });
+    showToast('Grooming task logged as completed!');
   };
 
   // Reset to sample defaults
@@ -321,6 +497,8 @@ export const PetProvider = ({ children }) => {
     setWeightHistory(initialWeightHistory);
     setExpenses(initialExpenses);
     setAppointments(initialAppointments);
+    setDailyRoutines(initialDailyRoutines);
+    setGroomingTasks(initialGrooming);
     showToast('Platform reset to realistic mock dataset.');
   };
 
@@ -348,6 +526,13 @@ export const PetProvider = ({ children }) => {
         petAppointments: appointments.filter((a) => a.petId === activePetId),
         addAppointment,
         cancelAppointment,
+        dailyRoutine: dailyRoutines[activePetId] || { feeding: [], medications: [], walks: [], hydration: {} },
+        toggleFeedingDone,
+        toggleMedicationDone,
+        addWalkEntry,
+        toggleHydrationDone,
+        groomingList: groomingTasks[activePetId] || [],
+        logGroomingDone,
         activeTab,
         setActiveTab,
         searchQuery,
@@ -355,6 +540,12 @@ export const PetProvider = ({ children }) => {
         toast,
         showToast,
         resetToDefaults,
+        isCommandPaletteOpen,
+        setIsCommandPaletteOpen,
+        isEditPetModalOpen,
+        setIsEditPetModalOpen,
+        isIdCardModalOpen,
+        setIsIdCardModalOpen,
       }}
     >
       {children}

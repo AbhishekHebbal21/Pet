@@ -4,31 +4,55 @@
 
 @layer base {
   body {
-    @apply bg-slate-50 text-slate-900 font-sans;
+    @apply bg-sand-50 text-sand-900 font-sans antialiased;
     overflow-x: hidden;
+    letter-spacing: -0.011em;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    letter-spacing: -0.025em;
   }
 }
 
-/* Custom scrollbars */
+/* Warm subtle scrollbar */
 ::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
+  width: 7px;
+  height: 7px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #f1f5f9;
+  background: #F4EFEA;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #cbd5e1;
+  background: #D8CDC0;
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #94a3b8;
+  background: #BAA795;
 }
 
-/* Print specific styles for Digital Passport */
+/* Smooth focus rings */
+*:focus-visible {
+  outline: 2px solid #1E5E3E;
+  outline-offset: 2px;
+}
+
+/* Subtle micro-surfaces */
+.paper-card {
+  background: #FFFFFF;
+  border: 1px solid #E8E1D7;
+  box-shadow: 0 1px 3px rgba(34, 28, 22, 0.04), 0 6px 16px rgba(34, 28, 22, 0.02);
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.paper-card:hover {
+  border-color: #D8CDC0;
+  box-shadow: 0 4px 14px rgba(34, 28, 22, 0.07);
+}
+
+/* Print specific styles for Digital Passport & ID */
 @media print {
   body {
     background: white !important;
@@ -44,7 +68,7 @@
   }
 
   .printable-card {
-    border: 1px solid #e2e8f0 !important;
+    border: 1px solid #E8E1D7 !important;
     box-shadow: none !important;
     page-break-inside: avoid;
   }

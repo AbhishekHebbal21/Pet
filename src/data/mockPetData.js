@@ -12,11 +12,23 @@ export const initialPets = [
     age: '3 years 2 mos',
     birthDate: '2023-04-12',
     gender: 'Male (Neutered)',
+    neutered: true,
+    bcsScore: 5,
+    activityLevel: 'High',
+    rabiesTagNumber: 'TAG-2025-98402',
+    microchipBarcode: '985141002348912',
+    temperament: ['Gentle & Loving', 'Ball Obsessed', 'Water Enthusiast', 'Friendly with Dogs'],
+    neutered: true,
+    bcsScore: 5, // Body condition score (1-9 scale, 5 is ideal)
+    activityLevel: 'High',
+    rabiesTagNumber: 'TAG-2025-98402',
+    microchipBarcode: '985141002348912',
+    temperament: ['Gentle & Loving', 'Ball Obsessed', 'Water Enthusiast', 'Friendly with Dogs'],
     weight: 32.4,
     idealWeightRange: [29.0, 34.0],
     weightUnit: 'kg',
     microchipId: '985141002348912',
-    collarColor: 'Emerald Green',
+    collarColor: 'Forest Pine',
     photo: 'https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=800&q=80',
     status: 'Healthy',
     bloodType: 'DEA 1.1 Negative',
@@ -24,6 +36,14 @@ export const initialPets = [
     chronicConditions: ['None'],
     diet: 'Royal Canin Golden Retriever Adult (2.5 cups / twice daily)',
     insurancePolicy: 'HealthyPaws #HP-849201 (90% Co-pay)',
+    insuranceDetails: {
+      provider: 'HealthyPaws',
+      policyNumber: 'HP-849201',
+      coPay: '90%',
+      deductible: '$250 / yr',
+      status: 'Active',
+      claimPhone: '+1 (800) 453-4054',
+    },
     owner: {
       name: 'Vipin Sharma',
       phone: '+1 (555) 382-9014',
@@ -41,11 +61,17 @@ export const initialPets = [
     age: '2 years 6 mos',
     birthDate: '2024-01-18',
     gender: 'Female (Spayed)',
+    neutered: true,
+    bcsScore: 5,
+    activityLevel: 'Moderate',
+    rabiesTagNumber: 'TAG-2025-5510',
+    microchipBarcode: '985141005928172',
+    temperament: ['Quiet & Royal', 'Sunbeam Chaser', 'Cuddle on Own Terms', 'Loves Combing'],
     weight: 4.1,
     idealWeightRange: [3.8, 4.5],
     weightUnit: 'kg',
     microchipId: '985141005928172',
-    collarColor: 'Rose Amber',
+    collarColor: 'Warm Caramel',
     photo: 'https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=80',
     status: 'Healthy',
     bloodType: 'Type A',
@@ -53,6 +79,14 @@ export const initialPets = [
     chronicConditions: ['Sensitive tear ducts (requires daily saline wipe)'],
     diet: "Hill's Science Diet Indoor Hairball Control (1/2 cup + 1 wet pouch)",
     insurancePolicy: 'Trupanion #TR-391820 (Full Coverage)',
+    insuranceDetails: {
+      provider: 'Trupanion',
+      policyNumber: 'TR-391820',
+      coPay: '100%',
+      deductible: '$200 / condition',
+      status: 'Active',
+      claimPhone: '+1 (888) 878-7264',
+    },
     owner: {
       name: 'Vipin Sharma',
       phone: '+1 (555) 382-9014',
@@ -70,11 +104,23 @@ export const initialPets = [
     age: '1 year 8 mos',
     birthDate: '2024-11-05',
     gender: 'Male',
+    neutered: false,
+    bcsScore: 6,
+    activityLevel: 'Medium-Low',
+    rabiesTagNumber: 'TAG-2025-0041',
+    microchipBarcode: '985141007721094',
+    temperament: ['Playful Clown', 'Snore Champion', 'Loyal Shadow', 'Treat Driven'],
+    neutered: false,
+    bcsScore: 6, // Slightly sturdy
+    activityLevel: 'Medium-Low',
+    rabiesTagNumber: 'TAG-2025-0041',
+    microchipBarcode: '985141007721094',
+    temperament: ['Playful Clown', 'Snore Champion', 'Loyal Shadow', 'Treat Driven'],
     weight: 12.8,
     idealWeightRange: [11.0, 13.5],
     weightUnit: 'kg',
     microchipId: '985141007721094',
-    collarColor: 'Midnight Navy',
+    collarColor: 'Deep Charcoal',
     photo: 'https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=800&q=80',
     status: 'Needs Attention',
     bloodType: 'DEA 1.1 Positive',
@@ -82,6 +128,14 @@ export const initialPets = [
     chronicConditions: ['Mild brachycephalic airway syndrome (keep cool)'],
     diet: 'Purina Pro Plan Sensitive Skin & Stomach Salmon & Rice',
     insurancePolicy: 'Lemonade Pet #LM-284910',
+    insuranceDetails: {
+      provider: 'Lemonade',
+      policyNumber: 'LM-284910',
+      coPay: '80%',
+      deductible: '$500 / yr',
+      status: 'Active',
+      claimPhone: '+1 (844) 733-8663',
+    },
     owner: {
       name: 'Vipin Sharma',
       phone: '+1 (555) 382-9014',
@@ -99,11 +153,17 @@ export const initialPets = [
     age: '4 years',
     birthDate: '2022-07-20',
     gender: 'Female',
+    neutered: false,
+    bcsScore: 5,
+    activityLevel: 'High',
+    rabiesTagNumber: 'AVIAN-LEG-5829',
+    microchipBarcode: 'AVIAN-BAND-5829',
+    temperament: ['Curious Explorer', 'Loud Singer', 'Shoulder Percher', 'Head Scratch Lover'],
     weight: 0.125,
     idealWeightRange: [0.115, 0.135],
     weightUnit: 'kg',
     microchipId: 'AVIAN-BAND-5829',
-    collarColor: 'Sun Yellow',
+    collarColor: 'Golden Ochre',
     photo: 'https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=80',
     status: 'Healthy',
     bloodType: 'Avian Standard',
@@ -111,6 +171,14 @@ export const initialPets = [
     chronicConditions: ['None'],
     diet: "Harrison's High Potency Super Fine Pellets + Fresh Papaya & Seed treats",
     insurancePolicy: 'Nationwide Exotic Pet #NW-99214',
+    insuranceDetails: {
+      provider: 'Nationwide Avian',
+      policyNumber: 'NW-99214',
+      coPay: '70%',
+      deductible: '$300 / yr',
+      status: 'Active',
+      claimPhone: '+1 (800) 874-0362',
+    },
     owner: {
       name: 'Vipin Sharma',
       phone: '+1 (555) 382-9014',
@@ -121,6 +189,339 @@ export const initialPets = [
     qrCodeId: 'PULSE-KIWI-5829',
   }
 ];
+
+// ============================================================================
+// Daily Care & Routine Trackers (Feeding, Meds, Walks & Hydration)
+// ============================================================================
+export const initialDailyRoutines = {
+  'pet-1': {
+    feeding: [
+      { id: 'f-1', meal: 'Morning Breakfast', time: '07:30 AM', portion: '1.25 cups', food: 'Royal Canin Adult Golden', completed: true, timestamp: '07:42 AM' },
+      { id: 'f-2', meal: 'Evening Dinner', time: '06:30 PM', portion: '1.25 cups', food: 'Royal Canin Adult Golden + Bone Broth topper', completed: false }
+    ],
+    medications: [
+      { id: 'm-1', name: 'Apoquel (Oclacitinib)', dosage: '16mg', schedule: 'Morning with breakfast', taken: true, streak: 14, notes: 'For seasonal pollen allergy' },
+      { id: 'm-2', name: 'Dasuquin Joint Chews', dosage: '1 chew', schedule: 'Evening with dinner', taken: false, streak: 28, notes: 'Glucosamine & chondroitin support' }
+    ],
+    walks: [
+      { id: 'w-1', time: '07:15 AM', duration: '35 mins', distance: '2.4 km', potty: 'Both (Pee & Poop)', notes: 'Played fetch at the park' },
+      { id: 'w-2', time: '01:00 PM', duration: '15 mins', distance: '0.9 km', potty: 'Pee only', notes: 'Midday sunny stroll' }
+    ],
+    targetWalks: 3,
+    targetDistanceKm: 4.5,
+    hydration: { bowlsRefreshed: true, lastRefillTime: '08:00 AM' }
+  },
+  'pet-2': {
+    feeding: [
+      { id: 'f-201', meal: 'Morning Wet Pouch', time: '08:00 AM', portion: '1 pouch (85g)', food: "Hill's Science Diet Hairball Wet", completed: true, timestamp: '08:05 AM' },
+      { id: 'f-202', meal: 'Evening Kibble', time: '07:00 PM', portion: '1/2 cup', food: "Hill's Science Diet Indoor Hairball Dry", completed: false }
+    ],
+    medications: [
+      { id: 'm-201', name: 'Optixcare L-Lysine Gel', dosage: '0.5 cm ribbon', schedule: 'Twice daily', taken: true, streak: 9, notes: 'Tear duct immunity' }
+    ],
+    walks: [
+      { id: 'w-201', time: '11:00 AM', duration: '20 mins', distance: '0.3 km', potty: 'Litter box clean', notes: 'Laser pointer & feather wand sprints' }
+    ],
+    targetWalks: 1,
+    targetDistanceKm: 0.5,
+    hydration: { bowlsRefreshed: true, lastRefillTime: '08:15 AM' }
+  },
+  'pet-3': {
+    feeding: [
+      { id: 'f-301', meal: 'Morning Breakfast', time: '07:00 AM', portion: '1 cup', food: 'Purina Pro Plan Sensitive Salmon', completed: true, timestamp: '07:15 AM' },
+      { id: 'f-302', meal: 'Evening Dinner', time: '06:00 PM', portion: '1 cup', food: 'Purina Pro Plan Sensitive Salmon', completed: false }
+    ],
+    medications: [
+      { id: 'm-301', name: 'Probiotic Powder (FortiFlora)', dosage: '1 sachet', schedule: 'Mixed into dinner', taken: false, streak: 6, notes: 'Sensitive stomach gut balance' }
+    ],
+    walks: [
+      { id: 'w-301', time: '07:45 AM', duration: '25 mins', distance: '1.4 km', potty: 'Both (Pee & Poop)', notes: 'Cool morning walk before pavement heats up' }
+    ],
+    targetWalks: 2,
+    targetDistanceKm: 2.5,
+    hydration: { bowlsRefreshed: true, lastRefillTime: '07:20 AM' }
+  },
+  'pet-4': {
+    feeding: [
+      { id: 'f-401', meal: 'Morning Harrison\'s Pellets', time: '08:30 AM', portion: '2 tbsp', food: 'Harrison\'s Super Fine Pellets', completed: true, timestamp: '08:35 AM' },
+      { id: 'f-402', meal: 'Afternoon Fresh Treat', time: '02:00 PM', portion: '1 slice', food: 'Organic Papaya & Bell Pepper seeds', completed: true, timestamp: '02:10 PM' }
+    ],
+    medications: [],
+    walks: [
+      { id: 'w-401', time: '10:00 AM', duration: '45 mins', distance: '0 km', potty: 'Liner checked', notes: 'Supervised out-of-cage free flight in living room' }
+    ],
+    targetWalks: 1,
+    targetDistanceKm: 0,
+    hydration: { bowlsRefreshed: true, lastRefillTime: '08:30 AM' }
+  }
+};
+
+// ============================================================================
+// Grooming & Preventative Hygiene Tracking
+// ============================================================================
+export const initialGrooming = {
+  'pet-1': [
+    { id: 'gr-1', title: 'Nail Clipping & Grinding', intervalDays: 21, lastDone: '2026-10-20', nextDue: '2026-11-10', category: 'Nails', notes: 'Keep quick visible under bright light' },
+    { id: 'gr-2', title: 'Ear Canal Wipe & Flush', intervalDays: 14, lastDone: '2026-10-28', nextDue: '2026-11-11', category: 'Ears', notes: 'Check for yeast scent or redness' },
+    { id: 'gr-3', title: 'Teeth Brushing with Enzymatic Paste', intervalDays: 2, lastDone: '2026-11-02', nextDue: '2026-11-04', category: 'Dental', notes: 'Poultry flavor enzymatic gel' },
+    { id: 'gr-4', title: 'Undercoat De-shedding & Warm Bath', intervalDays: 28, lastDone: '2026-10-14', nextDue: '2026-11-11', category: 'Coat', notes: 'High-velocity blow dry for dead fur' },
+    { id: 'gr-5', title: 'NexGard Flea & Tick Monthly Chew', intervalDays: 30, lastDone: '2026-10-12', nextDue: '2026-11-11', category: 'Parasite', notes: 'Chewable tablet with meal' }
+  ],
+  'pet-2': [
+    { id: 'gr-201', title: 'Facial Folds & Tear Duct Saline Wipe', intervalDays: 1, lastDone: '2026-11-03', nextDue: '2026-11-04', category: 'Eyes', notes: 'Prevents copper tear staining' },
+    { id: 'gr-202', title: 'Full Coat Slicker Comb-Out', intervalDays: 1, lastDone: '2026-11-02', nextDue: '2026-11-03', category: 'Coat', notes: 'Prevents armpit & belly mats' },
+    { id: 'gr-203', title: 'Front Claw Trim', intervalDays: 21, lastDone: '2026-10-18', nextDue: '2026-11-08', category: 'Nails', notes: 'Cat nail clippers only' }
+  ],
+  'pet-3': [
+    { id: 'gr-301', title: 'Facial Wrinkle Antiseptic Balm', intervalDays: 2, lastDone: '2026-11-02', nextDue: '2026-11-04', category: 'Skin', notes: 'Keep skin folds clean & dry' },
+    { id: 'gr-302', title: 'Nose Leather & Paw Butter', intervalDays: 7, lastDone: '2026-10-31', nextDue: '2026-11-07', category: 'Paws', notes: 'Prevents hyperkeratosis crust' },
+    { id: 'gr-303', title: 'Ear Canal Disinfection', intervalDays: 14, lastDone: '2026-10-25', nextDue: '2026-11-08', category: 'Ears', notes: 'Bat ears prone to wax buildup' }
+  ],
+  'pet-4': [
+    { id: 'gr-401', title: 'Warm Water Feather Mist Shower', intervalDays: 2, lastDone: '2026-11-02', nextDue: '2026-11-04', category: 'Feathers', notes: 'Encourages natural preening' },
+    { id: 'gr-402', title: 'Beak Condition Check & Cuttlebone', intervalDays: 30, lastDone: '2026-10-15', nextDue: '2026-11-14', category: 'Beak', notes: 'Natural calcium wear' }
+  ]
+};
+
+// ============================================================================
+// Comprehensive Pet Toxic vs Safe Foods Database
+// ============================================================================
+export const toxicFoodDatabase = [
+  {
+    name: 'Xylitol (Birch Sweetener)',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Dogs (Extremely Fatal)',
+    category: 'Sweets & Additives',
+    description: 'Found in sugar-free gum, peanut butter, syrups, and baked goods. Causes instant massive insulin surge, hypoglycemic collapse, and acute liver failure.',
+    symptoms: 'Vomiting, loss of coordination, seizures, collapse within 30-60 mins.',
+    action: 'Rush to Emergency ER immediately. Induce emesis ONLY under vet direction.'
+  },
+  {
+    name: 'Dark Chocolate & Cocoa',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Sweets & Additives',
+    description: 'Contains theobromine and caffeine. Dogs cannot metabolize methylxanthines, leading to cardiac arrhythmia and neurotoxicity.',
+    symptoms: 'Extreme panting, hyperactivity, vomiting, rapid irregular heartbeat, seizures.',
+    action: 'ER emergency triage. Save package wrapper to calculate exact theobromine dose.'
+  },
+  {
+    name: 'Grapes & Raisins',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Dogs',
+    category: 'Fruits',
+    description: 'Tartaric acid content causes unpredictable idiosyncratic acute renal failure. Even a single raisin can cause lethal toxicity in sensitive canines.',
+    symptoms: 'Lethargy, abdominal pain, vomiting, cessation of urination (anuria).',
+    action: 'Immediate veterinary fluid diuresis within 2 hours of ingestion.'
+  },
+  {
+    name: 'Lilies (All Varieties)',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Cats (100% Fatal Threat)',
+    category: 'Plants & Flora',
+    description: 'Even licking pollen grains or drinking flower vase water triggers fatal feline kidney failure in 36-72 hours.',
+    symptoms: 'Drooling, vomiting, loss of appetite, acute dehydration, kidney failure.',
+    action: 'Rush cat to 24/7 ER immediately for aggressive 48-hour IV fluid therapy.'
+  },
+  {
+    name: 'Onions, Garlic & Chives',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Vegetables & Seasonings',
+    description: 'Thiosulfates and disulfides destroy red blood cells (hemolytic anemia, Heinz body formation). Powdered forms are 5x more concentrated.',
+    symptoms: 'Pale or jaundiced gums, dark orange/red urine, weakness, rapid breathing.',
+    action: 'Contact veterinary clinic immediately. Blood transfusion may be required.'
+  },
+  {
+    name: 'Macadamia Nuts',
+    safety: 'High Hazard',
+    speciesRisk: 'Dogs',
+    category: 'Nuts & Seeds',
+    description: 'Unknown toxin targets canine nervous and neuromuscular systems.',
+    symptoms: 'Hind leg weakness, inability to stand, tremors, high fever, joint swelling.',
+    action: 'Call emergency vet. Symptom management with muscle relaxants and IV fluids.'
+  },
+  {
+    name: 'Cooked Bones (Poultry / Steak)',
+    safety: 'High Hazard',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Meats & Bones',
+    description: 'Cooked bones become brittle and splinter into needle-sharp shards that pierce the stomach, intestines, or lodge in the esophagus.',
+    symptoms: 'Choking, retching, bloody stool, acute peritonitis, whimpering.',
+    action: 'Do NOT induce vomiting (shards lacerate on way back up). Call ER for x-ray.'
+  },
+  {
+    name: 'Avocado',
+    safety: 'Moderate Hazard',
+    speciesRisk: 'Birds (Fatal), Dogs (Pit Choking)',
+    category: 'Fruits',
+    description: 'Contains persin, a fungicidal toxin harmless to humans but lethal to birds (cardiac necrosis). In dogs, large pit poses acute intestinal obstruction risk.',
+    symptoms: 'Birds: Respiratory distress, heart failure. Dogs: Intestinal blockage.',
+    action: 'Never feed avocado to birds. Watch for blockage symptoms in dogs.'
+  },
+  {
+    name: 'Dairy / Cow Milk',
+    safety: 'Caution',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Dairy',
+    description: 'Most adult dogs and cats are lactose intolerant. High lactose causes acute gastrointestinal distress and bloating.',
+    symptoms: 'Soft stool, diarrhea, flatulence, abdominal rumbling.',
+    action: 'Feed lactose-free goat milk or pet-formulated probiotic yogurt only.'
+  },
+  {
+    name: 'Bacon & High-Fat Scraps',
+    safety: 'Caution',
+    speciesRisk: 'Dogs',
+    category: 'Meats & Bones',
+    description: 'Excess dietary fat triggers acute pancreatitis — an agonizing, life-threatening inflammation of the digestive enzymes.',
+    symptoms: 'Severe hunching ("prayer pose"), severe abdominal pain, projectile vomiting.',
+    action: 'Avoid table scraps. Seek vet care if hunching and vomiting occur.'
+  },
+  {
+    name: 'Fresh Blueberries',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs, Cats & Birds',
+    category: 'Fruits',
+    description: 'Superfood packed with antioxidants (anthocyanins), vitamin C, and fiber. Excellent low-calorie reward treats.',
+    symptoms: 'None when fed in moderation (10% daily caloric limit).',
+    action: 'Great frozen for summer treats or training rewards.'
+  },
+  {
+    name: 'Plain Pumpkin (Puree)',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Vegetables & Seasonings',
+    description: 'Rich in soluble fiber and beta carotene. Clinically recommended by vets to normalize both mild diarrhea and constipation.',
+    symptoms: 'Helps firm stool and soothe stomach lining.',
+    action: 'Use 100% pure canned pumpkin (NOT pumpkin pie spice mix).'
+  },
+  {
+    name: 'Cooked Salmon & Fish Oil',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Meats & Bones',
+    description: 'Loaded with EPA/DHA Omega-3 fatty acids for joint lubrication, glossy fur, and heart support. Must be plain, unseasoned, and thoroughly cooked.',
+    symptoms: 'Promotes healthy coat and reduces skin allergies.',
+    action: 'Never feed raw salmon (risk of salmon poisoning flukes).'
+  },
+  {
+    name: 'Crunchy Carrots',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs & Birds',
+    category: 'Vegetables & Seasonings',
+    description: 'Low-calorie, rich in vitamin A, and provides natural mechanical tartar scrubbing for teeth when gnawed raw.',
+    symptoms: 'Zero toxicity, excellent chewing enrichment.',
+    action: 'Cut into bite-sized chunks for smaller dogs to prevent choking.'
+  },
+  {
+    name: 'Seedless Watermelon',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs & Birds',
+    category: 'Fruits',
+    description: '92% water with potassium, lycopene, and vitamin A. Superb for hot day hydration.',
+    symptoms: 'Refreshing hydration.',
+    action: 'Remove all black seeds and rind (which can cause intestinal blockage).'
+  }
+];
+
+// ============================================================================
+// Interactive Symptom Triage Clinical Decision Engine
+// ============================================================================
+export const symptomTriageCategories = [
+  {
+    id: 'digestive',
+    label: 'Digestive & Stomach',
+    icon: 'Soup',
+    symptoms: [
+      {
+        id: 'vomiting_repeated',
+        name: 'Repeated Vomiting (>2 times in 6 hours)',
+        urgency: 'emergency',
+        redFlags: ['Unproductive retching with bloated tight abdomen (suspected GDV / bloat)', 'Vomiting blood or coffee-ground substance', 'Extreme lethargy or unable to stand'],
+        advice: 'Withhold food immediately. Continuous vomiting risks fatal dehydration and electrolyte collapse. Transport to 24/7 ER.',
+        immediateSteps: ['Check gum color: healthy is salmon pink, pale/white indicates shock', 'Keep head low during transport to prevent aspiration pneumonia', 'Do not administer human anti-emetics']
+      },
+      {
+        id: 'mild_diarrhea',
+        name: 'Mild Loose Stool (Eating & drinking normally)',
+        urgency: 'monitor',
+        redFlags: ['Black tarry stool (melena) or frank red blood', 'Pet becomes dull, feverish, or refuses water', 'Persists longer than 48 hours'],
+        advice: 'Likely dietary indiscretion or mild stress. Feed bland diet (boiled chicken breast and plain white rice or pumpkin) for 24-48 hours.',
+        immediateSteps: ['Ensure unlimited fresh cool water to avoid dehydration', 'Add a sachet of pet probiotics to food', 'Collect a clean stool sample in a ziplock bag if vet visit is needed']
+      },
+      {
+        id: 'foreign_ingestion',
+        name: 'Swallowed Inedible Object (Socks, Toys, String)',
+        urgency: 'vet_soon',
+        redFlags: ['Linear foreign body (strings/yarn in cats) — NEVER pull string from mouth or rectum!', 'Abdominal pain upon light touch', 'Vomiting up water immediately after drinking'],
+        advice: 'Contact vet within 2-4 hours. Endoscopy can retrieve objects before they pass into lower intestines where surgery is required.',
+        immediateSteps: ['Do not induce vomiting if object is sharp, caustic, or linear', 'Note exact time and description of item ingested', 'Call clinic ahead so x-ray suite can be prepped']
+      }
+    ]
+  },
+  {
+    id: 'respiratory',
+    label: 'Breathing & Coughing',
+    icon: 'Activity',
+    symptoms: [
+      {
+        id: 'open_mouth_breathing',
+        name: 'Cats Open-Mouth Breathing / Canine Gasping',
+        urgency: 'emergency',
+        redFlags: ['Cats NEVER normally pant or breathe with mouth open (critical respiratory distress)', 'Blue, purple, or gray tongue and gums (cyanosis)', 'Flared nostrils with heavy stomach movement'],
+        advice: 'LIFE-THREATENING EMERGENCY. Oxygen starvation occurs rapidly. Transport pet immediately in a cool, quiet vehicle.',
+        immediateSteps: ['Keep pet as calm as possible (stress worsens airway collapse)', 'Run vehicle AC at full blast', 'Call the emergency trauma center while en route so oxygen chamber is warm and ready']
+      },
+      {
+        id: 'kennel_cough',
+        name: 'Honking Cough after Boarding or Dog Park',
+        urgency: 'vet_soon',
+        redFlags: ['Pet becomes lethargic or develops high fever (>103°F)', 'Yellow/green nasal discharge or crackling breath sounds (secondary pneumonia)'],
+        advice: 'Common canine infectious tracheobronchitis (Kennel Cough). Isolate from other dogs immediately to prevent contagion.',
+        immediateSteps: ['Use a chest harness instead of neck collar to relieve trachea pressure', 'Run a hot bathroom shower and let pet breathe steam for 10 minutes', 'Book clinical exam for cough suppressants or antibiotics']
+      }
+    ]
+  },
+  {
+    id: 'mobility',
+    label: 'Limping & Musculoskeletal',
+    icon: 'Footprints',
+    symptoms: [
+      {
+        id: 'non_weight_bearing',
+        name: 'Sudden Complete Inability to Walk / Limping',
+        urgency: 'vet_soon',
+        redFlags: ['Limb dangling at unnatural angle (suspected fracture)', 'Loss of deep pain sensation in toes', 'Paralysis of hind legs (Intervertebral Disc Disease / IVDD in Dachshunds/Frenchies)'],
+        advice: 'If back legs are paralyzed or pet cannot stand, treat as acute neurosurgical emergency (rush to neurologist ER within 12 hours).',
+        immediateSteps: ['Strict crate rest — do not allow stairs or jumping', 'Support belly with a rolled towel sling to go outside for bathroom', 'Do NEVER give human Ibuprofen, Tylenol, or Aspirin (toxic to pets)']
+      }
+    ]
+  },
+  {
+    id: 'eyes_ears',
+    label: 'Eyes, Ears & Head',
+    icon: 'Sparkles',
+    symptoms: [
+      {
+        id: 'eye_squinting',
+        name: 'Squinting, Pawing at Eye, or Cloudy Cornea',
+        urgency: 'vet_soon',
+        redFlags: ['Eye bulging forward (proptosis)', 'Visible scratch, corneal ulcer, or yellow purulent discharge', 'Unequal pupil sizes'],
+        advice: 'Eyes deteriorate rapidly. A corneal scratch can ulcerate and rupture within 24-48 hours if left untreated.',
+        immediateSteps: ['Put an Elizabethan cone collar on pet to prevent clawing', 'Flush gently with sterile saline eyewash (NOT human redness drops like Visine)', 'Seek veterinary fluorescein stain check today']
+      },
+      {
+        id: 'head_shaking',
+        name: 'Vigorous Head Shaking & Ear Scratching',
+        urgency: 'monitor',
+        redFlags: ['Ear flap swollen like a pillow (aural hematoma)', 'Loss of balance, head tilt, or walking in circles (inner ear/vestibular issue)'],
+        advice: 'Usually ear mites, yeast, or bacterial otitis externa. Clean ear canal gently with pet antiseptic flush and schedule routine vet visit.',
+        immediateSteps: ['Do not stick Q-tips down into ear canal', 'Note whether odor is sweet/corn-chip (yeast) or sour (bacteria)', 'Schedule vet exam for ear cytology slide']
+      }
+    ]
+  }
+];
+
 
 export const initialVaccines = {
   'pet-1': [
@@ -492,6 +893,339 @@ export const initialAppointments = [
   }
 ];
 
+// ============================================================================
+// Daily Care & Routine Trackers (Feeding, Meds, Walks & Hydration)
+// ============================================================================
+export const initialDailyRoutines = {
+  'pet-1': {
+    feeding: [
+      { id: 'f-1', meal: 'Morning Breakfast', time: '07:30 AM', portion: '1.25 cups', food: 'Royal Canin Adult Golden', completed: true, timestamp: '07:42 AM' },
+      { id: 'f-2', meal: 'Evening Dinner', time: '06:30 PM', portion: '1.25 cups', food: 'Royal Canin Adult Golden + Bone Broth topper', completed: false }
+    ],
+    medications: [
+      { id: 'm-1', name: 'Apoquel (Oclacitinib)', dosage: '16mg', schedule: 'Morning with breakfast', taken: true, streak: 14, notes: 'For seasonal pollen allergy' },
+      { id: 'm-2', name: 'Dasuquin Joint Chews', dosage: '1 chew', schedule: 'Evening with dinner', taken: false, streak: 28, notes: 'Glucosamine & chondroitin support' }
+    ],
+    walks: [
+      { id: 'w-1', time: '07:15 AM', duration: '35 mins', distance: '2.4 km', potty: 'Both (Pee & Poop)', notes: 'Played fetch at the park' },
+      { id: 'w-2', time: '01:00 PM', duration: '15 mins', distance: '0.9 km', potty: 'Pee only', notes: 'Midday sunny stroll' }
+    ],
+    targetWalks: 3,
+    targetDistanceKm: 4.5,
+    hydration: { bowlsRefreshed: true, lastRefillTime: '08:00 AM' }
+  },
+  'pet-2': {
+    feeding: [
+      { id: 'f-201', meal: 'Morning Wet Pouch', time: '08:00 AM', portion: '1 pouch (85g)', food: "Hill's Science Diet Hairball Wet", completed: true, timestamp: '08:05 AM' },
+      { id: 'f-202', meal: 'Evening Kibble', time: '07:00 PM', portion: '1/2 cup', food: "Hill's Science Diet Indoor Hairball Dry", completed: false }
+    ],
+    medications: [
+      { id: 'm-201', name: 'Optixcare L-Lysine Gel', dosage: '0.5 cm ribbon', schedule: 'Twice daily', taken: true, streak: 9, notes: 'Tear duct immunity' }
+    ],
+    walks: [
+      { id: 'w-201', time: '11:00 AM', duration: '20 mins', distance: '0.3 km', potty: 'Litter box clean', notes: 'Laser pointer & feather wand sprints' }
+    ],
+    targetWalks: 1,
+    targetDistanceKm: 0.5,
+    hydration: { bowlsRefreshed: true, lastRefillTime: '08:15 AM' }
+  },
+  'pet-3': {
+    feeding: [
+      { id: 'f-301', meal: 'Morning Breakfast', time: '07:00 AM', portion: '1 cup', food: 'Purina Pro Plan Sensitive Salmon', completed: true, timestamp: '07:15 AM' },
+      { id: 'f-302', meal: 'Evening Dinner', time: '06:00 PM', portion: '1 cup', food: 'Purina Pro Plan Sensitive Salmon', completed: false }
+    ],
+    medications: [
+      { id: 'm-301', name: 'Probiotic Powder (FortiFlora)', dosage: '1 sachet', schedule: 'Mixed into dinner', taken: false, streak: 6, notes: 'Sensitive stomach gut balance' }
+    ],
+    walks: [
+      { id: 'w-301', time: '07:45 AM', duration: '25 mins', distance: '1.4 km', potty: 'Both (Pee & Poop)', notes: 'Cool morning walk before pavement heats up' }
+    ],
+    targetWalks: 2,
+    targetDistanceKm: 2.5,
+    hydration: { bowlsRefreshed: true, lastRefillTime: '07:20 AM' }
+  },
+  'pet-4': {
+    feeding: [
+      { id: 'f-401', meal: 'Morning Harrison\'s Pellets', time: '08:30 AM', portion: '2 tbsp', food: 'Harrison\'s Super Fine Pellets', completed: true, timestamp: '08:35 AM' },
+      { id: 'f-402', meal: 'Afternoon Fresh Treat', time: '02:00 PM', portion: '1 slice', food: 'Organic Papaya & Bell Pepper seeds', completed: true, timestamp: '02:10 PM' }
+    ],
+    medications: [],
+    walks: [
+      { id: 'w-401', time: '10:00 AM', duration: '45 mins', distance: '0 km', potty: 'Liner checked', notes: 'Supervised out-of-cage free flight in living room' }
+    ],
+    targetWalks: 1,
+    targetDistanceKm: 0,
+    hydration: { bowlsRefreshed: true, lastRefillTime: '08:30 AM' }
+  }
+};
+
+// ============================================================================
+// Grooming & Preventative Hygiene Tracking
+// ============================================================================
+export const initialGrooming = {
+  'pet-1': [
+    { id: 'gr-1', title: 'Nail Clipping & Grinding', intervalDays: 21, lastDone: '2026-10-20', nextDue: '2026-11-10', category: 'Nails', notes: 'Keep quick visible under bright light' },
+    { id: 'gr-2', title: 'Ear Canal Wipe & Flush', intervalDays: 14, lastDone: '2026-10-28', nextDue: '2026-11-11', category: 'Ears', notes: 'Check for yeast scent or redness' },
+    { id: 'gr-3', title: 'Teeth Brushing with Enzymatic Paste', intervalDays: 2, lastDone: '2026-11-02', nextDue: '2026-11-04', category: 'Dental', notes: 'Poultry flavor enzymatic gel' },
+    { id: 'gr-4', title: 'Undercoat De-shedding & Warm Bath', intervalDays: 28, lastDone: '2026-10-14', nextDue: '2026-11-11', category: 'Coat', notes: 'High-velocity blow dry for dead fur' },
+    { id: 'gr-5', title: 'NexGard Flea & Tick Monthly Chew', intervalDays: 30, lastDone: '2026-10-12', nextDue: '2026-11-11', category: 'Parasite', notes: 'Chewable tablet with meal' }
+  ],
+  'pet-2': [
+    { id: 'gr-201', title: 'Facial Folds & Tear Duct Saline Wipe', intervalDays: 1, lastDone: '2026-11-03', nextDue: '2026-11-04', category: 'Eyes', notes: 'Prevents copper tear staining' },
+    { id: 'gr-202', title: 'Full Coat Slicker Comb-Out', intervalDays: 1, lastDone: '2026-11-02', nextDue: '2026-11-03', category: 'Coat', notes: 'Prevents armpit & belly mats' },
+    { id: 'gr-203', title: 'Front Claw Trim', intervalDays: 21, lastDone: '2026-10-18', nextDue: '2026-11-08', category: 'Nails', notes: 'Cat nail clippers only' }
+  ],
+  'pet-3': [
+    { id: 'gr-301', title: 'Facial Wrinkle Antiseptic Balm', intervalDays: 2, lastDone: '2026-11-02', nextDue: '2026-11-04', category: 'Skin', notes: 'Keep skin folds clean & dry' },
+    { id: 'gr-302', title: 'Nose Leather & Paw Butter', intervalDays: 7, lastDone: '2026-10-31', nextDue: '2026-11-07', category: 'Paws', notes: 'Prevents hyperkeratosis crust' },
+    { id: 'gr-303', title: 'Ear Canal Disinfection', intervalDays: 14, lastDone: '2026-10-25', nextDue: '2026-11-08', category: 'Ears', notes: 'Bat ears prone to wax buildup' }
+  ],
+  'pet-4': [
+    { id: 'gr-401', title: 'Warm Water Feather Mist Shower', intervalDays: 2, lastDone: '2026-11-02', nextDue: '2026-11-04', category: 'Feathers', notes: 'Encourages natural preening' },
+    { id: 'gr-402', title: 'Beak Condition Check & Cuttlebone', intervalDays: 30, lastDone: '2026-10-15', nextDue: '2026-11-14', category: 'Beak', notes: 'Natural calcium wear' }
+  ]
+};
+
+// ============================================================================
+// Comprehensive Pet Toxic vs Safe Foods Database
+// ============================================================================
+export const toxicFoodDatabase = [
+  {
+    name: 'Xylitol (Birch Sweetener)',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Dogs (Extremely Fatal)',
+    category: 'Sweets & Additives',
+    description: 'Found in sugar-free gum, peanut butter, syrups, and baked goods. Causes instant massive insulin surge, hypoglycemic collapse, and acute liver failure.',
+    symptoms: 'Vomiting, loss of coordination, seizures, collapse within 30-60 mins.',
+    action: 'Rush to Emergency ER immediately. Induce emesis ONLY under vet direction.'
+  },
+  {
+    name: 'Dark Chocolate & Cocoa',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Sweets & Additives',
+    description: 'Contains theobromine and caffeine. Dogs cannot metabolize methylxanthines, leading to cardiac arrhythmia and neurotoxicity.',
+    symptoms: 'Extreme panting, hyperactivity, vomiting, rapid irregular heartbeat, seizures.',
+    action: 'ER emergency triage. Save package wrapper to calculate exact theobromine dose.'
+  },
+  {
+    name: 'Grapes & Raisins',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Dogs',
+    category: 'Fruits',
+    description: 'Tartaric acid content causes unpredictable idiosyncratic acute renal failure. Even a single raisin can cause lethal toxicity in sensitive canines.',
+    symptoms: 'Lethargy, abdominal pain, vomiting, cessation of urination (anuria).',
+    action: 'Immediate veterinary fluid diuresis within 2 hours of ingestion.'
+  },
+  {
+    name: 'Lilies (All Varieties)',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Cats (100% Fatal Threat)',
+    category: 'Plants & Flora',
+    description: 'Even licking pollen grains or drinking flower vase water triggers fatal feline kidney failure in 36-72 hours.',
+    symptoms: 'Drooling, vomiting, loss of appetite, acute dehydration, kidney failure.',
+    action: 'Rush cat to 24/7 ER immediately for aggressive 48-hour IV fluid therapy.'
+  },
+  {
+    name: 'Onions, Garlic & Chives',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Vegetables & Seasonings',
+    description: 'Thiosulfates and disulfides destroy red blood cells (hemolytic anemia, Heinz body formation). Powdered forms are 5x more concentrated.',
+    symptoms: 'Pale or jaundiced gums, dark orange/red urine, weakness, rapid breathing.',
+    action: 'Contact veterinary clinic immediately. Blood transfusion may be required.'
+  },
+  {
+    name: 'Macadamia Nuts',
+    safety: 'High Hazard',
+    speciesRisk: 'Dogs',
+    category: 'Nuts & Seeds',
+    description: 'Unknown toxin targets canine nervous and neuromuscular systems.',
+    symptoms: 'Hind leg weakness, inability to stand, tremors, high fever, joint swelling.',
+    action: 'Call emergency vet. Symptom management with muscle relaxants and IV fluids.'
+  },
+  {
+    name: 'Cooked Bones (Poultry / Steak)',
+    safety: 'High Hazard',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Meats & Bones',
+    description: 'Cooked bones become brittle and splinter into needle-sharp shards that pierce the stomach, intestines, or lodge in the esophagus.',
+    symptoms: 'Choking, retching, bloody stool, acute peritonitis, whimpering.',
+    action: 'Do NOT induce vomiting (shards lacerate on way back up). Call ER for x-ray.'
+  },
+  {
+    name: 'Avocado',
+    safety: 'Moderate Hazard',
+    speciesRisk: 'Birds (Fatal), Dogs (Pit Choking)',
+    category: 'Fruits',
+    description: 'Contains persin, a fungicidal toxin harmless to humans but lethal to birds (cardiac necrosis). In dogs, large pit poses acute intestinal obstruction risk.',
+    symptoms: 'Birds: Respiratory distress, heart failure. Dogs: Intestinal blockage.',
+    action: 'Never feed avocado to birds. Watch for blockage symptoms in dogs.'
+  },
+  {
+    name: 'Dairy / Cow Milk',
+    safety: 'Caution',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Dairy',
+    description: 'Most adult dogs and cats are lactose intolerant. High lactose causes acute gastrointestinal distress and bloating.',
+    symptoms: 'Soft stool, diarrhea, flatulence, abdominal rumbling.',
+    action: 'Feed lactose-free goat milk or pet-formulated probiotic yogurt only.'
+  },
+  {
+    name: 'Bacon & High-Fat Scraps',
+    safety: 'Caution',
+    speciesRisk: 'Dogs',
+    category: 'Meats & Bones',
+    description: 'Excess dietary fat triggers acute pancreatitis — an agonizing, life-threatening inflammation of the digestive enzymes.',
+    symptoms: 'Severe hunching ("prayer pose"), severe abdominal pain, projectile vomiting.',
+    action: 'Avoid table scraps. Seek vet care if hunching and vomiting occur.'
+  },
+  {
+    name: 'Fresh Blueberries',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs, Cats & Birds',
+    category: 'Fruits',
+    description: 'Superfood packed with antioxidants (anthocyanins), vitamin C, and fiber. Excellent low-calorie reward treats.',
+    symptoms: 'None when fed in moderation (10% daily caloric limit).',
+    action: 'Great frozen for summer treats or training rewards.'
+  },
+  {
+    name: 'Plain Pumpkin (Puree)',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Vegetables & Seasonings',
+    description: 'Rich in soluble fiber and beta carotene. Clinically recommended by vets to normalize both mild diarrhea and constipation.',
+    symptoms: 'Helps firm stool and soothe stomach lining.',
+    action: 'Use 100% pure canned pumpkin (NOT pumpkin pie spice mix).'
+  },
+  {
+    name: 'Cooked Salmon & Fish Oil',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Meats & Bones',
+    description: 'Loaded with EPA/DHA Omega-3 fatty acids for joint lubrication, glossy fur, and heart support. Must be plain, unseasoned, and thoroughly cooked.',
+    symptoms: 'Promotes healthy coat and reduces skin allergies.',
+    action: 'Never feed raw salmon (risk of salmon poisoning flukes).'
+  },
+  {
+    name: 'Crunchy Carrots',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs & Birds',
+    category: 'Vegetables & Seasonings',
+    description: 'Low-calorie, rich in vitamin A, and provides natural mechanical tartar scrubbing for teeth when gnawed raw.',
+    symptoms: 'Zero toxicity, excellent chewing enrichment.',
+    action: 'Cut into bite-sized chunks for smaller dogs to prevent choking.'
+  },
+  {
+    name: 'Seedless Watermelon',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs & Birds',
+    category: 'Fruits',
+    description: '92% water with potassium, lycopene, and vitamin A. Superb for hot day hydration.',
+    symptoms: 'Refreshing hydration.',
+    action: 'Remove all black seeds and rind (which can cause intestinal blockage).'
+  }
+];
+
+// ============================================================================
+// Interactive Symptom Triage Clinical Decision Engine
+// ============================================================================
+export const symptomTriageCategories = [
+  {
+    id: 'digestive',
+    label: 'Digestive & Stomach',
+    icon: 'Soup',
+    symptoms: [
+      {
+        id: 'vomiting_repeated',
+        name: 'Repeated Vomiting (>2 times in 6 hours)',
+        urgency: 'emergency',
+        redFlags: ['Unproductive retching with bloated tight abdomen (suspected GDV / bloat)', 'Vomiting blood or coffee-ground substance', 'Extreme lethargy or unable to stand'],
+        advice: 'Withhold food immediately. Continuous vomiting risks fatal dehydration and electrolyte collapse. Transport to 24/7 ER.',
+        immediateSteps: ['Check gum color: healthy is salmon pink, pale/white indicates shock', 'Keep head low during transport to prevent aspiration pneumonia', 'Do not administer human anti-emetics']
+      },
+      {
+        id: 'mild_diarrhea',
+        name: 'Mild Loose Stool (Eating & drinking normally)',
+        urgency: 'monitor',
+        redFlags: ['Black tarry stool (melena) or frank red blood', 'Pet becomes dull, feverish, or refuses water', 'Persists longer than 48 hours'],
+        advice: 'Likely dietary indiscretion or mild stress. Feed bland diet (boiled chicken breast and plain white rice or pumpkin) for 24-48 hours.',
+        immediateSteps: ['Ensure unlimited fresh cool water to avoid dehydration', 'Add a sachet of pet probiotics to food', 'Collect a clean stool sample in a ziplock bag if vet visit is needed']
+      },
+      {
+        id: 'foreign_ingestion',
+        name: 'Swallowed Inedible Object (Socks, Toys, String)',
+        urgency: 'vet_soon',
+        redFlags: ['Linear foreign body (strings/yarn in cats) — NEVER pull string from mouth or rectum!', 'Abdominal pain upon light touch', 'Vomiting up water immediately after drinking'],
+        advice: 'Contact vet within 2-4 hours. Endoscopy can retrieve objects before they pass into lower intestines where surgery is required.',
+        immediateSteps: ['Do not induce vomiting if object is sharp, caustic, or linear', 'Note exact time and description of item ingested', 'Call clinic ahead so x-ray suite can be prepped']
+      }
+    ]
+  },
+  {
+    id: 'respiratory',
+    label: 'Breathing & Coughing',
+    icon: 'Activity',
+    symptoms: [
+      {
+        id: 'open_mouth_breathing',
+        name: 'Cats Open-Mouth Breathing / Canine Gasping',
+        urgency: 'emergency',
+        redFlags: ['Cats NEVER normally pant or breathe with mouth open (critical respiratory distress)', 'Blue, purple, or gray tongue and gums (cyanosis)', 'Flared nostrils with heavy stomach movement'],
+        advice: 'LIFE-THREATENING EMERGENCY. Oxygen starvation occurs rapidly. Transport pet immediately in a cool, quiet vehicle.',
+        immediateSteps: ['Keep pet as calm as possible (stress worsens airway collapse)', 'Run vehicle AC at full blast', 'Call the emergency trauma center while en route so oxygen chamber is warm and ready']
+      },
+      {
+        id: 'kennel_cough',
+        name: 'Honking Cough after Boarding or Dog Park',
+        urgency: 'vet_soon',
+        redFlags: ['Pet becomes lethargic or develops high fever (>103°F)', 'Yellow/green nasal discharge or crackling breath sounds (secondary pneumonia)'],
+        advice: 'Common canine infectious tracheobronchitis (Kennel Cough). Isolate from other dogs immediately to prevent contagion.',
+        immediateSteps: ['Use a chest harness instead of neck collar to relieve trachea pressure', 'Run a hot bathroom shower and let pet breathe steam for 10 minutes', 'Book clinical exam for cough suppressants or antibiotics']
+      }
+    ]
+  },
+  {
+    id: 'mobility',
+    label: 'Limping & Musculoskeletal',
+    icon: 'Footprints',
+    symptoms: [
+      {
+        id: 'non_weight_bearing',
+        name: 'Sudden Complete Inability to Walk / Limping',
+        urgency: 'vet_soon',
+        redFlags: ['Limb dangling at unnatural angle (suspected fracture)', 'Loss of deep pain sensation in toes', 'Paralysis of hind legs (Intervertebral Disc Disease / IVDD in Dachshunds/Frenchies)'],
+        advice: 'If back legs are paralyzed or pet cannot stand, treat as acute neurosurgical emergency (rush to neurologist ER within 12 hours).',
+        immediateSteps: ['Strict crate rest — do not allow stairs or jumping', 'Support belly with a rolled towel sling to go outside for bathroom', 'Do NEVER give human Ibuprofen, Tylenol, or Aspirin (toxic to pets)']
+      }
+    ]
+  },
+  {
+    id: 'eyes_ears',
+    label: 'Eyes, Ears & Head',
+    icon: 'Sparkles',
+    symptoms: [
+      {
+        id: 'eye_squinting',
+        name: 'Squinting, Pawing at Eye, or Cloudy Cornea',
+        urgency: 'vet_soon',
+        redFlags: ['Eye bulging forward (proptosis)', 'Visible scratch, corneal ulcer, or yellow purulent discharge', 'Unequal pupil sizes'],
+        advice: 'Eyes deteriorate rapidly. A corneal scratch can ulcerate and rupture within 24-48 hours if left untreated.',
+        immediateSteps: ['Put an Elizabethan cone collar on pet to prevent clawing', 'Flush gently with sterile saline eyewash (NOT human redness drops like Visine)', 'Seek veterinary fluorescein stain check today']
+      },
+      {
+        id: 'head_shaking',
+        name: 'Vigorous Head Shaking & Ear Scratching',
+        urgency: 'monitor',
+        redFlags: ['Ear flap swollen like a pillow (aural hematoma)', 'Loss of balance, head tilt, or walking in circles (inner ear/vestibular issue)'],
+        advice: 'Usually ear mites, yeast, or bacterial otitis externa. Clean ear canal gently with pet antiseptic flush and schedule routine vet visit.',
+        immediateSteps: ['Do not stick Q-tips down into ear canal', 'Note whether odor is sweet/corn-chip (yeast) or sour (bacteria)', 'Schedule vet exam for ear cytology slide']
+      }
+    ]
+  }
+];
+
+
 export const servicesCatalog = [
   {
     id: 'srv-1',
@@ -555,6 +1289,339 @@ export const servicesCatalog = [
   }
 ];
 
+// ============================================================================
+// Daily Care & Routine Trackers (Feeding, Meds, Walks & Hydration)
+// ============================================================================
+export const initialDailyRoutines = {
+  'pet-1': {
+    feeding: [
+      { id: 'f-1', meal: 'Morning Breakfast', time: '07:30 AM', portion: '1.25 cups', food: 'Royal Canin Adult Golden', completed: true, timestamp: '07:42 AM' },
+      { id: 'f-2', meal: 'Evening Dinner', time: '06:30 PM', portion: '1.25 cups', food: 'Royal Canin Adult Golden + Bone Broth topper', completed: false }
+    ],
+    medications: [
+      { id: 'm-1', name: 'Apoquel (Oclacitinib)', dosage: '16mg', schedule: 'Morning with breakfast', taken: true, streak: 14, notes: 'For seasonal pollen allergy' },
+      { id: 'm-2', name: 'Dasuquin Joint Chews', dosage: '1 chew', schedule: 'Evening with dinner', taken: false, streak: 28, notes: 'Glucosamine & chondroitin support' }
+    ],
+    walks: [
+      { id: 'w-1', time: '07:15 AM', duration: '35 mins', distance: '2.4 km', potty: 'Both (Pee & Poop)', notes: 'Played fetch at the park' },
+      { id: 'w-2', time: '01:00 PM', duration: '15 mins', distance: '0.9 km', potty: 'Pee only', notes: 'Midday sunny stroll' }
+    ],
+    targetWalks: 3,
+    targetDistanceKm: 4.5,
+    hydration: { bowlsRefreshed: true, lastRefillTime: '08:00 AM' }
+  },
+  'pet-2': {
+    feeding: [
+      { id: 'f-201', meal: 'Morning Wet Pouch', time: '08:00 AM', portion: '1 pouch (85g)', food: "Hill's Science Diet Hairball Wet", completed: true, timestamp: '08:05 AM' },
+      { id: 'f-202', meal: 'Evening Kibble', time: '07:00 PM', portion: '1/2 cup', food: "Hill's Science Diet Indoor Hairball Dry", completed: false }
+    ],
+    medications: [
+      { id: 'm-201', name: 'Optixcare L-Lysine Gel', dosage: '0.5 cm ribbon', schedule: 'Twice daily', taken: true, streak: 9, notes: 'Tear duct immunity' }
+    ],
+    walks: [
+      { id: 'w-201', time: '11:00 AM', duration: '20 mins', distance: '0.3 km', potty: 'Litter box clean', notes: 'Laser pointer & feather wand sprints' }
+    ],
+    targetWalks: 1,
+    targetDistanceKm: 0.5,
+    hydration: { bowlsRefreshed: true, lastRefillTime: '08:15 AM' }
+  },
+  'pet-3': {
+    feeding: [
+      { id: 'f-301', meal: 'Morning Breakfast', time: '07:00 AM', portion: '1 cup', food: 'Purina Pro Plan Sensitive Salmon', completed: true, timestamp: '07:15 AM' },
+      { id: 'f-302', meal: 'Evening Dinner', time: '06:00 PM', portion: '1 cup', food: 'Purina Pro Plan Sensitive Salmon', completed: false }
+    ],
+    medications: [
+      { id: 'm-301', name: 'Probiotic Powder (FortiFlora)', dosage: '1 sachet', schedule: 'Mixed into dinner', taken: false, streak: 6, notes: 'Sensitive stomach gut balance' }
+    ],
+    walks: [
+      { id: 'w-301', time: '07:45 AM', duration: '25 mins', distance: '1.4 km', potty: 'Both (Pee & Poop)', notes: 'Cool morning walk before pavement heats up' }
+    ],
+    targetWalks: 2,
+    targetDistanceKm: 2.5,
+    hydration: { bowlsRefreshed: true, lastRefillTime: '07:20 AM' }
+  },
+  'pet-4': {
+    feeding: [
+      { id: 'f-401', meal: 'Morning Harrison\'s Pellets', time: '08:30 AM', portion: '2 tbsp', food: 'Harrison\'s Super Fine Pellets', completed: true, timestamp: '08:35 AM' },
+      { id: 'f-402', meal: 'Afternoon Fresh Treat', time: '02:00 PM', portion: '1 slice', food: 'Organic Papaya & Bell Pepper seeds', completed: true, timestamp: '02:10 PM' }
+    ],
+    medications: [],
+    walks: [
+      { id: 'w-401', time: '10:00 AM', duration: '45 mins', distance: '0 km', potty: 'Liner checked', notes: 'Supervised out-of-cage free flight in living room' }
+    ],
+    targetWalks: 1,
+    targetDistanceKm: 0,
+    hydration: { bowlsRefreshed: true, lastRefillTime: '08:30 AM' }
+  }
+};
+
+// ============================================================================
+// Grooming & Preventative Hygiene Tracking
+// ============================================================================
+export const initialGrooming = {
+  'pet-1': [
+    { id: 'gr-1', title: 'Nail Clipping & Grinding', intervalDays: 21, lastDone: '2026-10-20', nextDue: '2026-11-10', category: 'Nails', notes: 'Keep quick visible under bright light' },
+    { id: 'gr-2', title: 'Ear Canal Wipe & Flush', intervalDays: 14, lastDone: '2026-10-28', nextDue: '2026-11-11', category: 'Ears', notes: 'Check for yeast scent or redness' },
+    { id: 'gr-3', title: 'Teeth Brushing with Enzymatic Paste', intervalDays: 2, lastDone: '2026-11-02', nextDue: '2026-11-04', category: 'Dental', notes: 'Poultry flavor enzymatic gel' },
+    { id: 'gr-4', title: 'Undercoat De-shedding & Warm Bath', intervalDays: 28, lastDone: '2026-10-14', nextDue: '2026-11-11', category: 'Coat', notes: 'High-velocity blow dry for dead fur' },
+    { id: 'gr-5', title: 'NexGard Flea & Tick Monthly Chew', intervalDays: 30, lastDone: '2026-10-12', nextDue: '2026-11-11', category: 'Parasite', notes: 'Chewable tablet with meal' }
+  ],
+  'pet-2': [
+    { id: 'gr-201', title: 'Facial Folds & Tear Duct Saline Wipe', intervalDays: 1, lastDone: '2026-11-03', nextDue: '2026-11-04', category: 'Eyes', notes: 'Prevents copper tear staining' },
+    { id: 'gr-202', title: 'Full Coat Slicker Comb-Out', intervalDays: 1, lastDone: '2026-11-02', nextDue: '2026-11-03', category: 'Coat', notes: 'Prevents armpit & belly mats' },
+    { id: 'gr-203', title: 'Front Claw Trim', intervalDays: 21, lastDone: '2026-10-18', nextDue: '2026-11-08', category: 'Nails', notes: 'Cat nail clippers only' }
+  ],
+  'pet-3': [
+    { id: 'gr-301', title: 'Facial Wrinkle Antiseptic Balm', intervalDays: 2, lastDone: '2026-11-02', nextDue: '2026-11-04', category: 'Skin', notes: 'Keep skin folds clean & dry' },
+    { id: 'gr-302', title: 'Nose Leather & Paw Butter', intervalDays: 7, lastDone: '2026-10-31', nextDue: '2026-11-07', category: 'Paws', notes: 'Prevents hyperkeratosis crust' },
+    { id: 'gr-303', title: 'Ear Canal Disinfection', intervalDays: 14, lastDone: '2026-10-25', nextDue: '2026-11-08', category: 'Ears', notes: 'Bat ears prone to wax buildup' }
+  ],
+  'pet-4': [
+    { id: 'gr-401', title: 'Warm Water Feather Mist Shower', intervalDays: 2, lastDone: '2026-11-02', nextDue: '2026-11-04', category: 'Feathers', notes: 'Encourages natural preening' },
+    { id: 'gr-402', title: 'Beak Condition Check & Cuttlebone', intervalDays: 30, lastDone: '2026-10-15', nextDue: '2026-11-14', category: 'Beak', notes: 'Natural calcium wear' }
+  ]
+};
+
+// ============================================================================
+// Comprehensive Pet Toxic vs Safe Foods Database
+// ============================================================================
+export const toxicFoodDatabase = [
+  {
+    name: 'Xylitol (Birch Sweetener)',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Dogs (Extremely Fatal)',
+    category: 'Sweets & Additives',
+    description: 'Found in sugar-free gum, peanut butter, syrups, and baked goods. Causes instant massive insulin surge, hypoglycemic collapse, and acute liver failure.',
+    symptoms: 'Vomiting, loss of coordination, seizures, collapse within 30-60 mins.',
+    action: 'Rush to Emergency ER immediately. Induce emesis ONLY under vet direction.'
+  },
+  {
+    name: 'Dark Chocolate & Cocoa',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Sweets & Additives',
+    description: 'Contains theobromine and caffeine. Dogs cannot metabolize methylxanthines, leading to cardiac arrhythmia and neurotoxicity.',
+    symptoms: 'Extreme panting, hyperactivity, vomiting, rapid irregular heartbeat, seizures.',
+    action: 'ER emergency triage. Save package wrapper to calculate exact theobromine dose.'
+  },
+  {
+    name: 'Grapes & Raisins',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Dogs',
+    category: 'Fruits',
+    description: 'Tartaric acid content causes unpredictable idiosyncratic acute renal failure. Even a single raisin can cause lethal toxicity in sensitive canines.',
+    symptoms: 'Lethargy, abdominal pain, vomiting, cessation of urination (anuria).',
+    action: 'Immediate veterinary fluid diuresis within 2 hours of ingestion.'
+  },
+  {
+    name: 'Lilies (All Varieties)',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Cats (100% Fatal Threat)',
+    category: 'Plants & Flora',
+    description: 'Even licking pollen grains or drinking flower vase water triggers fatal feline kidney failure in 36-72 hours.',
+    symptoms: 'Drooling, vomiting, loss of appetite, acute dehydration, kidney failure.',
+    action: 'Rush cat to 24/7 ER immediately for aggressive 48-hour IV fluid therapy.'
+  },
+  {
+    name: 'Onions, Garlic & Chives',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Vegetables & Seasonings',
+    description: 'Thiosulfates and disulfides destroy red blood cells (hemolytic anemia, Heinz body formation). Powdered forms are 5x more concentrated.',
+    symptoms: 'Pale or jaundiced gums, dark orange/red urine, weakness, rapid breathing.',
+    action: 'Contact veterinary clinic immediately. Blood transfusion may be required.'
+  },
+  {
+    name: 'Macadamia Nuts',
+    safety: 'High Hazard',
+    speciesRisk: 'Dogs',
+    category: 'Nuts & Seeds',
+    description: 'Unknown toxin targets canine nervous and neuromuscular systems.',
+    symptoms: 'Hind leg weakness, inability to stand, tremors, high fever, joint swelling.',
+    action: 'Call emergency vet. Symptom management with muscle relaxants and IV fluids.'
+  },
+  {
+    name: 'Cooked Bones (Poultry / Steak)',
+    safety: 'High Hazard',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Meats & Bones',
+    description: 'Cooked bones become brittle and splinter into needle-sharp shards that pierce the stomach, intestines, or lodge in the esophagus.',
+    symptoms: 'Choking, retching, bloody stool, acute peritonitis, whimpering.',
+    action: 'Do NOT induce vomiting (shards lacerate on way back up). Call ER for x-ray.'
+  },
+  {
+    name: 'Avocado',
+    safety: 'Moderate Hazard',
+    speciesRisk: 'Birds (Fatal), Dogs (Pit Choking)',
+    category: 'Fruits',
+    description: 'Contains persin, a fungicidal toxin harmless to humans but lethal to birds (cardiac necrosis). In dogs, large pit poses acute intestinal obstruction risk.',
+    symptoms: 'Birds: Respiratory distress, heart failure. Dogs: Intestinal blockage.',
+    action: 'Never feed avocado to birds. Watch for blockage symptoms in dogs.'
+  },
+  {
+    name: 'Dairy / Cow Milk',
+    safety: 'Caution',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Dairy',
+    description: 'Most adult dogs and cats are lactose intolerant. High lactose causes acute gastrointestinal distress and bloating.',
+    symptoms: 'Soft stool, diarrhea, flatulence, abdominal rumbling.',
+    action: 'Feed lactose-free goat milk or pet-formulated probiotic yogurt only.'
+  },
+  {
+    name: 'Bacon & High-Fat Scraps',
+    safety: 'Caution',
+    speciesRisk: 'Dogs',
+    category: 'Meats & Bones',
+    description: 'Excess dietary fat triggers acute pancreatitis — an agonizing, life-threatening inflammation of the digestive enzymes.',
+    symptoms: 'Severe hunching ("prayer pose"), severe abdominal pain, projectile vomiting.',
+    action: 'Avoid table scraps. Seek vet care if hunching and vomiting occur.'
+  },
+  {
+    name: 'Fresh Blueberries',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs, Cats & Birds',
+    category: 'Fruits',
+    description: 'Superfood packed with antioxidants (anthocyanins), vitamin C, and fiber. Excellent low-calorie reward treats.',
+    symptoms: 'None when fed in moderation (10% daily caloric limit).',
+    action: 'Great frozen for summer treats or training rewards.'
+  },
+  {
+    name: 'Plain Pumpkin (Puree)',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Vegetables & Seasonings',
+    description: 'Rich in soluble fiber and beta carotene. Clinically recommended by vets to normalize both mild diarrhea and constipation.',
+    symptoms: 'Helps firm stool and soothe stomach lining.',
+    action: 'Use 100% pure canned pumpkin (NOT pumpkin pie spice mix).'
+  },
+  {
+    name: 'Cooked Salmon & Fish Oil',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Meats & Bones',
+    description: 'Loaded with EPA/DHA Omega-3 fatty acids for joint lubrication, glossy fur, and heart support. Must be plain, unseasoned, and thoroughly cooked.',
+    symptoms: 'Promotes healthy coat and reduces skin allergies.',
+    action: 'Never feed raw salmon (risk of salmon poisoning flukes).'
+  },
+  {
+    name: 'Crunchy Carrots',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs & Birds',
+    category: 'Vegetables & Seasonings',
+    description: 'Low-calorie, rich in vitamin A, and provides natural mechanical tartar scrubbing for teeth when gnawed raw.',
+    symptoms: 'Zero toxicity, excellent chewing enrichment.',
+    action: 'Cut into bite-sized chunks for smaller dogs to prevent choking.'
+  },
+  {
+    name: 'Seedless Watermelon',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs & Birds',
+    category: 'Fruits',
+    description: '92% water with potassium, lycopene, and vitamin A. Superb for hot day hydration.',
+    symptoms: 'Refreshing hydration.',
+    action: 'Remove all black seeds and rind (which can cause intestinal blockage).'
+  }
+];
+
+// ============================================================================
+// Interactive Symptom Triage Clinical Decision Engine
+// ============================================================================
+export const symptomTriageCategories = [
+  {
+    id: 'digestive',
+    label: 'Digestive & Stomach',
+    icon: 'Soup',
+    symptoms: [
+      {
+        id: 'vomiting_repeated',
+        name: 'Repeated Vomiting (>2 times in 6 hours)',
+        urgency: 'emergency',
+        redFlags: ['Unproductive retching with bloated tight abdomen (suspected GDV / bloat)', 'Vomiting blood or coffee-ground substance', 'Extreme lethargy or unable to stand'],
+        advice: 'Withhold food immediately. Continuous vomiting risks fatal dehydration and electrolyte collapse. Transport to 24/7 ER.',
+        immediateSteps: ['Check gum color: healthy is salmon pink, pale/white indicates shock', 'Keep head low during transport to prevent aspiration pneumonia', 'Do not administer human anti-emetics']
+      },
+      {
+        id: 'mild_diarrhea',
+        name: 'Mild Loose Stool (Eating & drinking normally)',
+        urgency: 'monitor',
+        redFlags: ['Black tarry stool (melena) or frank red blood', 'Pet becomes dull, feverish, or refuses water', 'Persists longer than 48 hours'],
+        advice: 'Likely dietary indiscretion or mild stress. Feed bland diet (boiled chicken breast and plain white rice or pumpkin) for 24-48 hours.',
+        immediateSteps: ['Ensure unlimited fresh cool water to avoid dehydration', 'Add a sachet of pet probiotics to food', 'Collect a clean stool sample in a ziplock bag if vet visit is needed']
+      },
+      {
+        id: 'foreign_ingestion',
+        name: 'Swallowed Inedible Object (Socks, Toys, String)',
+        urgency: 'vet_soon',
+        redFlags: ['Linear foreign body (strings/yarn in cats) — NEVER pull string from mouth or rectum!', 'Abdominal pain upon light touch', 'Vomiting up water immediately after drinking'],
+        advice: 'Contact vet within 2-4 hours. Endoscopy can retrieve objects before they pass into lower intestines where surgery is required.',
+        immediateSteps: ['Do not induce vomiting if object is sharp, caustic, or linear', 'Note exact time and description of item ingested', 'Call clinic ahead so x-ray suite can be prepped']
+      }
+    ]
+  },
+  {
+    id: 'respiratory',
+    label: 'Breathing & Coughing',
+    icon: 'Activity',
+    symptoms: [
+      {
+        id: 'open_mouth_breathing',
+        name: 'Cats Open-Mouth Breathing / Canine Gasping',
+        urgency: 'emergency',
+        redFlags: ['Cats NEVER normally pant or breathe with mouth open (critical respiratory distress)', 'Blue, purple, or gray tongue and gums (cyanosis)', 'Flared nostrils with heavy stomach movement'],
+        advice: 'LIFE-THREATENING EMERGENCY. Oxygen starvation occurs rapidly. Transport pet immediately in a cool, quiet vehicle.',
+        immediateSteps: ['Keep pet as calm as possible (stress worsens airway collapse)', 'Run vehicle AC at full blast', 'Call the emergency trauma center while en route so oxygen chamber is warm and ready']
+      },
+      {
+        id: 'kennel_cough',
+        name: 'Honking Cough after Boarding or Dog Park',
+        urgency: 'vet_soon',
+        redFlags: ['Pet becomes lethargic or develops high fever (>103°F)', 'Yellow/green nasal discharge or crackling breath sounds (secondary pneumonia)'],
+        advice: 'Common canine infectious tracheobronchitis (Kennel Cough). Isolate from other dogs immediately to prevent contagion.',
+        immediateSteps: ['Use a chest harness instead of neck collar to relieve trachea pressure', 'Run a hot bathroom shower and let pet breathe steam for 10 minutes', 'Book clinical exam for cough suppressants or antibiotics']
+      }
+    ]
+  },
+  {
+    id: 'mobility',
+    label: 'Limping & Musculoskeletal',
+    icon: 'Footprints',
+    symptoms: [
+      {
+        id: 'non_weight_bearing',
+        name: 'Sudden Complete Inability to Walk / Limping',
+        urgency: 'vet_soon',
+        redFlags: ['Limb dangling at unnatural angle (suspected fracture)', 'Loss of deep pain sensation in toes', 'Paralysis of hind legs (Intervertebral Disc Disease / IVDD in Dachshunds/Frenchies)'],
+        advice: 'If back legs are paralyzed or pet cannot stand, treat as acute neurosurgical emergency (rush to neurologist ER within 12 hours).',
+        immediateSteps: ['Strict crate rest — do not allow stairs or jumping', 'Support belly with a rolled towel sling to go outside for bathroom', 'Do NEVER give human Ibuprofen, Tylenol, or Aspirin (toxic to pets)']
+      }
+    ]
+  },
+  {
+    id: 'eyes_ears',
+    label: 'Eyes, Ears & Head',
+    icon: 'Sparkles',
+    symptoms: [
+      {
+        id: 'eye_squinting',
+        name: 'Squinting, Pawing at Eye, or Cloudy Cornea',
+        urgency: 'vet_soon',
+        redFlags: ['Eye bulging forward (proptosis)', 'Visible scratch, corneal ulcer, or yellow purulent discharge', 'Unequal pupil sizes'],
+        advice: 'Eyes deteriorate rapidly. A corneal scratch can ulcerate and rupture within 24-48 hours if left untreated.',
+        immediateSteps: ['Put an Elizabethan cone collar on pet to prevent clawing', 'Flush gently with sterile saline eyewash (NOT human redness drops like Visine)', 'Seek veterinary fluorescein stain check today']
+      },
+      {
+        id: 'head_shaking',
+        name: 'Vigorous Head Shaking & Ear Scratching',
+        urgency: 'monitor',
+        redFlags: ['Ear flap swollen like a pillow (aural hematoma)', 'Loss of balance, head tilt, or walking in circles (inner ear/vestibular issue)'],
+        advice: 'Usually ear mites, yeast, or bacterial otitis externa. Clean ear canal gently with pet antiseptic flush and schedule routine vet visit.',
+        immediateSteps: ['Do not stick Q-tips down into ear canal', 'Note whether odor is sweet/corn-chip (yeast) or sour (bacteria)', 'Schedule vet exam for ear cytology slide']
+      }
+    ]
+  }
+];
+
+
 export const vetDirectory = [
   {
     id: 'vet-1',
@@ -602,6 +1669,339 @@ export const vetDirectory = [
   }
 ];
 
+// ============================================================================
+// Daily Care & Routine Trackers (Feeding, Meds, Walks & Hydration)
+// ============================================================================
+export const initialDailyRoutines = {
+  'pet-1': {
+    feeding: [
+      { id: 'f-1', meal: 'Morning Breakfast', time: '07:30 AM', portion: '1.25 cups', food: 'Royal Canin Adult Golden', completed: true, timestamp: '07:42 AM' },
+      { id: 'f-2', meal: 'Evening Dinner', time: '06:30 PM', portion: '1.25 cups', food: 'Royal Canin Adult Golden + Bone Broth topper', completed: false }
+    ],
+    medications: [
+      { id: 'm-1', name: 'Apoquel (Oclacitinib)', dosage: '16mg', schedule: 'Morning with breakfast', taken: true, streak: 14, notes: 'For seasonal pollen allergy' },
+      { id: 'm-2', name: 'Dasuquin Joint Chews', dosage: '1 chew', schedule: 'Evening with dinner', taken: false, streak: 28, notes: 'Glucosamine & chondroitin support' }
+    ],
+    walks: [
+      { id: 'w-1', time: '07:15 AM', duration: '35 mins', distance: '2.4 km', potty: 'Both (Pee & Poop)', notes: 'Played fetch at the park' },
+      { id: 'w-2', time: '01:00 PM', duration: '15 mins', distance: '0.9 km', potty: 'Pee only', notes: 'Midday sunny stroll' }
+    ],
+    targetWalks: 3,
+    targetDistanceKm: 4.5,
+    hydration: { bowlsRefreshed: true, lastRefillTime: '08:00 AM' }
+  },
+  'pet-2': {
+    feeding: [
+      { id: 'f-201', meal: 'Morning Wet Pouch', time: '08:00 AM', portion: '1 pouch (85g)', food: "Hill's Science Diet Hairball Wet", completed: true, timestamp: '08:05 AM' },
+      { id: 'f-202', meal: 'Evening Kibble', time: '07:00 PM', portion: '1/2 cup', food: "Hill's Science Diet Indoor Hairball Dry", completed: false }
+    ],
+    medications: [
+      { id: 'm-201', name: 'Optixcare L-Lysine Gel', dosage: '0.5 cm ribbon', schedule: 'Twice daily', taken: true, streak: 9, notes: 'Tear duct immunity' }
+    ],
+    walks: [
+      { id: 'w-201', time: '11:00 AM', duration: '20 mins', distance: '0.3 km', potty: 'Litter box clean', notes: 'Laser pointer & feather wand sprints' }
+    ],
+    targetWalks: 1,
+    targetDistanceKm: 0.5,
+    hydration: { bowlsRefreshed: true, lastRefillTime: '08:15 AM' }
+  },
+  'pet-3': {
+    feeding: [
+      { id: 'f-301', meal: 'Morning Breakfast', time: '07:00 AM', portion: '1 cup', food: 'Purina Pro Plan Sensitive Salmon', completed: true, timestamp: '07:15 AM' },
+      { id: 'f-302', meal: 'Evening Dinner', time: '06:00 PM', portion: '1 cup', food: 'Purina Pro Plan Sensitive Salmon', completed: false }
+    ],
+    medications: [
+      { id: 'm-301', name: 'Probiotic Powder (FortiFlora)', dosage: '1 sachet', schedule: 'Mixed into dinner', taken: false, streak: 6, notes: 'Sensitive stomach gut balance' }
+    ],
+    walks: [
+      { id: 'w-301', time: '07:45 AM', duration: '25 mins', distance: '1.4 km', potty: 'Both (Pee & Poop)', notes: 'Cool morning walk before pavement heats up' }
+    ],
+    targetWalks: 2,
+    targetDistanceKm: 2.5,
+    hydration: { bowlsRefreshed: true, lastRefillTime: '07:20 AM' }
+  },
+  'pet-4': {
+    feeding: [
+      { id: 'f-401', meal: 'Morning Harrison\'s Pellets', time: '08:30 AM', portion: '2 tbsp', food: 'Harrison\'s Super Fine Pellets', completed: true, timestamp: '08:35 AM' },
+      { id: 'f-402', meal: 'Afternoon Fresh Treat', time: '02:00 PM', portion: '1 slice', food: 'Organic Papaya & Bell Pepper seeds', completed: true, timestamp: '02:10 PM' }
+    ],
+    medications: [],
+    walks: [
+      { id: 'w-401', time: '10:00 AM', duration: '45 mins', distance: '0 km', potty: 'Liner checked', notes: 'Supervised out-of-cage free flight in living room' }
+    ],
+    targetWalks: 1,
+    targetDistanceKm: 0,
+    hydration: { bowlsRefreshed: true, lastRefillTime: '08:30 AM' }
+  }
+};
+
+// ============================================================================
+// Grooming & Preventative Hygiene Tracking
+// ============================================================================
+export const initialGrooming = {
+  'pet-1': [
+    { id: 'gr-1', title: 'Nail Clipping & Grinding', intervalDays: 21, lastDone: '2026-10-20', nextDue: '2026-11-10', category: 'Nails', notes: 'Keep quick visible under bright light' },
+    { id: 'gr-2', title: 'Ear Canal Wipe & Flush', intervalDays: 14, lastDone: '2026-10-28', nextDue: '2026-11-11', category: 'Ears', notes: 'Check for yeast scent or redness' },
+    { id: 'gr-3', title: 'Teeth Brushing with Enzymatic Paste', intervalDays: 2, lastDone: '2026-11-02', nextDue: '2026-11-04', category: 'Dental', notes: 'Poultry flavor enzymatic gel' },
+    { id: 'gr-4', title: 'Undercoat De-shedding & Warm Bath', intervalDays: 28, lastDone: '2026-10-14', nextDue: '2026-11-11', category: 'Coat', notes: 'High-velocity blow dry for dead fur' },
+    { id: 'gr-5', title: 'NexGard Flea & Tick Monthly Chew', intervalDays: 30, lastDone: '2026-10-12', nextDue: '2026-11-11', category: 'Parasite', notes: 'Chewable tablet with meal' }
+  ],
+  'pet-2': [
+    { id: 'gr-201', title: 'Facial Folds & Tear Duct Saline Wipe', intervalDays: 1, lastDone: '2026-11-03', nextDue: '2026-11-04', category: 'Eyes', notes: 'Prevents copper tear staining' },
+    { id: 'gr-202', title: 'Full Coat Slicker Comb-Out', intervalDays: 1, lastDone: '2026-11-02', nextDue: '2026-11-03', category: 'Coat', notes: 'Prevents armpit & belly mats' },
+    { id: 'gr-203', title: 'Front Claw Trim', intervalDays: 21, lastDone: '2026-10-18', nextDue: '2026-11-08', category: 'Nails', notes: 'Cat nail clippers only' }
+  ],
+  'pet-3': [
+    { id: 'gr-301', title: 'Facial Wrinkle Antiseptic Balm', intervalDays: 2, lastDone: '2026-11-02', nextDue: '2026-11-04', category: 'Skin', notes: 'Keep skin folds clean & dry' },
+    { id: 'gr-302', title: 'Nose Leather & Paw Butter', intervalDays: 7, lastDone: '2026-10-31', nextDue: '2026-11-07', category: 'Paws', notes: 'Prevents hyperkeratosis crust' },
+    { id: 'gr-303', title: 'Ear Canal Disinfection', intervalDays: 14, lastDone: '2026-10-25', nextDue: '2026-11-08', category: 'Ears', notes: 'Bat ears prone to wax buildup' }
+  ],
+  'pet-4': [
+    { id: 'gr-401', title: 'Warm Water Feather Mist Shower', intervalDays: 2, lastDone: '2026-11-02', nextDue: '2026-11-04', category: 'Feathers', notes: 'Encourages natural preening' },
+    { id: 'gr-402', title: 'Beak Condition Check & Cuttlebone', intervalDays: 30, lastDone: '2026-10-15', nextDue: '2026-11-14', category: 'Beak', notes: 'Natural calcium wear' }
+  ]
+};
+
+// ============================================================================
+// Comprehensive Pet Toxic vs Safe Foods Database
+// ============================================================================
+export const toxicFoodDatabase = [
+  {
+    name: 'Xylitol (Birch Sweetener)',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Dogs (Extremely Fatal)',
+    category: 'Sweets & Additives',
+    description: 'Found in sugar-free gum, peanut butter, syrups, and baked goods. Causes instant massive insulin surge, hypoglycemic collapse, and acute liver failure.',
+    symptoms: 'Vomiting, loss of coordination, seizures, collapse within 30-60 mins.',
+    action: 'Rush to Emergency ER immediately. Induce emesis ONLY under vet direction.'
+  },
+  {
+    name: 'Dark Chocolate & Cocoa',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Sweets & Additives',
+    description: 'Contains theobromine and caffeine. Dogs cannot metabolize methylxanthines, leading to cardiac arrhythmia and neurotoxicity.',
+    symptoms: 'Extreme panting, hyperactivity, vomiting, rapid irregular heartbeat, seizures.',
+    action: 'ER emergency triage. Save package wrapper to calculate exact theobromine dose.'
+  },
+  {
+    name: 'Grapes & Raisins',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Dogs',
+    category: 'Fruits',
+    description: 'Tartaric acid content causes unpredictable idiosyncratic acute renal failure. Even a single raisin can cause lethal toxicity in sensitive canines.',
+    symptoms: 'Lethargy, abdominal pain, vomiting, cessation of urination (anuria).',
+    action: 'Immediate veterinary fluid diuresis within 2 hours of ingestion.'
+  },
+  {
+    name: 'Lilies (All Varieties)',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Cats (100% Fatal Threat)',
+    category: 'Plants & Flora',
+    description: 'Even licking pollen grains or drinking flower vase water triggers fatal feline kidney failure in 36-72 hours.',
+    symptoms: 'Drooling, vomiting, loss of appetite, acute dehydration, kidney failure.',
+    action: 'Rush cat to 24/7 ER immediately for aggressive 48-hour IV fluid therapy.'
+  },
+  {
+    name: 'Onions, Garlic & Chives',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Vegetables & Seasonings',
+    description: 'Thiosulfates and disulfides destroy red blood cells (hemolytic anemia, Heinz body formation). Powdered forms are 5x more concentrated.',
+    symptoms: 'Pale or jaundiced gums, dark orange/red urine, weakness, rapid breathing.',
+    action: 'Contact veterinary clinic immediately. Blood transfusion may be required.'
+  },
+  {
+    name: 'Macadamia Nuts',
+    safety: 'High Hazard',
+    speciesRisk: 'Dogs',
+    category: 'Nuts & Seeds',
+    description: 'Unknown toxin targets canine nervous and neuromuscular systems.',
+    symptoms: 'Hind leg weakness, inability to stand, tremors, high fever, joint swelling.',
+    action: 'Call emergency vet. Symptom management with muscle relaxants and IV fluids.'
+  },
+  {
+    name: 'Cooked Bones (Poultry / Steak)',
+    safety: 'High Hazard',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Meats & Bones',
+    description: 'Cooked bones become brittle and splinter into needle-sharp shards that pierce the stomach, intestines, or lodge in the esophagus.',
+    symptoms: 'Choking, retching, bloody stool, acute peritonitis, whimpering.',
+    action: 'Do NOT induce vomiting (shards lacerate on way back up). Call ER for x-ray.'
+  },
+  {
+    name: 'Avocado',
+    safety: 'Moderate Hazard',
+    speciesRisk: 'Birds (Fatal), Dogs (Pit Choking)',
+    category: 'Fruits',
+    description: 'Contains persin, a fungicidal toxin harmless to humans but lethal to birds (cardiac necrosis). In dogs, large pit poses acute intestinal obstruction risk.',
+    symptoms: 'Birds: Respiratory distress, heart failure. Dogs: Intestinal blockage.',
+    action: 'Never feed avocado to birds. Watch for blockage symptoms in dogs.'
+  },
+  {
+    name: 'Dairy / Cow Milk',
+    safety: 'Caution',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Dairy',
+    description: 'Most adult dogs and cats are lactose intolerant. High lactose causes acute gastrointestinal distress and bloating.',
+    symptoms: 'Soft stool, diarrhea, flatulence, abdominal rumbling.',
+    action: 'Feed lactose-free goat milk or pet-formulated probiotic yogurt only.'
+  },
+  {
+    name: 'Bacon & High-Fat Scraps',
+    safety: 'Caution',
+    speciesRisk: 'Dogs',
+    category: 'Meats & Bones',
+    description: 'Excess dietary fat triggers acute pancreatitis — an agonizing, life-threatening inflammation of the digestive enzymes.',
+    symptoms: 'Severe hunching ("prayer pose"), severe abdominal pain, projectile vomiting.',
+    action: 'Avoid table scraps. Seek vet care if hunching and vomiting occur.'
+  },
+  {
+    name: 'Fresh Blueberries',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs, Cats & Birds',
+    category: 'Fruits',
+    description: 'Superfood packed with antioxidants (anthocyanins), vitamin C, and fiber. Excellent low-calorie reward treats.',
+    symptoms: 'None when fed in moderation (10% daily caloric limit).',
+    action: 'Great frozen for summer treats or training rewards.'
+  },
+  {
+    name: 'Plain Pumpkin (Puree)',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Vegetables & Seasonings',
+    description: 'Rich in soluble fiber and beta carotene. Clinically recommended by vets to normalize both mild diarrhea and constipation.',
+    symptoms: 'Helps firm stool and soothe stomach lining.',
+    action: 'Use 100% pure canned pumpkin (NOT pumpkin pie spice mix).'
+  },
+  {
+    name: 'Cooked Salmon & Fish Oil',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Meats & Bones',
+    description: 'Loaded with EPA/DHA Omega-3 fatty acids for joint lubrication, glossy fur, and heart support. Must be plain, unseasoned, and thoroughly cooked.',
+    symptoms: 'Promotes healthy coat and reduces skin allergies.',
+    action: 'Never feed raw salmon (risk of salmon poisoning flukes).'
+  },
+  {
+    name: 'Crunchy Carrots',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs & Birds',
+    category: 'Vegetables & Seasonings',
+    description: 'Low-calorie, rich in vitamin A, and provides natural mechanical tartar scrubbing for teeth when gnawed raw.',
+    symptoms: 'Zero toxicity, excellent chewing enrichment.',
+    action: 'Cut into bite-sized chunks for smaller dogs to prevent choking.'
+  },
+  {
+    name: 'Seedless Watermelon',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs & Birds',
+    category: 'Fruits',
+    description: '92% water with potassium, lycopene, and vitamin A. Superb for hot day hydration.',
+    symptoms: 'Refreshing hydration.',
+    action: 'Remove all black seeds and rind (which can cause intestinal blockage).'
+  }
+];
+
+// ============================================================================
+// Interactive Symptom Triage Clinical Decision Engine
+// ============================================================================
+export const symptomTriageCategories = [
+  {
+    id: 'digestive',
+    label: 'Digestive & Stomach',
+    icon: 'Soup',
+    symptoms: [
+      {
+        id: 'vomiting_repeated',
+        name: 'Repeated Vomiting (>2 times in 6 hours)',
+        urgency: 'emergency',
+        redFlags: ['Unproductive retching with bloated tight abdomen (suspected GDV / bloat)', 'Vomiting blood or coffee-ground substance', 'Extreme lethargy or unable to stand'],
+        advice: 'Withhold food immediately. Continuous vomiting risks fatal dehydration and electrolyte collapse. Transport to 24/7 ER.',
+        immediateSteps: ['Check gum color: healthy is salmon pink, pale/white indicates shock', 'Keep head low during transport to prevent aspiration pneumonia', 'Do not administer human anti-emetics']
+      },
+      {
+        id: 'mild_diarrhea',
+        name: 'Mild Loose Stool (Eating & drinking normally)',
+        urgency: 'monitor',
+        redFlags: ['Black tarry stool (melena) or frank red blood', 'Pet becomes dull, feverish, or refuses water', 'Persists longer than 48 hours'],
+        advice: 'Likely dietary indiscretion or mild stress. Feed bland diet (boiled chicken breast and plain white rice or pumpkin) for 24-48 hours.',
+        immediateSteps: ['Ensure unlimited fresh cool water to avoid dehydration', 'Add a sachet of pet probiotics to food', 'Collect a clean stool sample in a ziplock bag if vet visit is needed']
+      },
+      {
+        id: 'foreign_ingestion',
+        name: 'Swallowed Inedible Object (Socks, Toys, String)',
+        urgency: 'vet_soon',
+        redFlags: ['Linear foreign body (strings/yarn in cats) — NEVER pull string from mouth or rectum!', 'Abdominal pain upon light touch', 'Vomiting up water immediately after drinking'],
+        advice: 'Contact vet within 2-4 hours. Endoscopy can retrieve objects before they pass into lower intestines where surgery is required.',
+        immediateSteps: ['Do not induce vomiting if object is sharp, caustic, or linear', 'Note exact time and description of item ingested', 'Call clinic ahead so x-ray suite can be prepped']
+      }
+    ]
+  },
+  {
+    id: 'respiratory',
+    label: 'Breathing & Coughing',
+    icon: 'Activity',
+    symptoms: [
+      {
+        id: 'open_mouth_breathing',
+        name: 'Cats Open-Mouth Breathing / Canine Gasping',
+        urgency: 'emergency',
+        redFlags: ['Cats NEVER normally pant or breathe with mouth open (critical respiratory distress)', 'Blue, purple, or gray tongue and gums (cyanosis)', 'Flared nostrils with heavy stomach movement'],
+        advice: 'LIFE-THREATENING EMERGENCY. Oxygen starvation occurs rapidly. Transport pet immediately in a cool, quiet vehicle.',
+        immediateSteps: ['Keep pet as calm as possible (stress worsens airway collapse)', 'Run vehicle AC at full blast', 'Call the emergency trauma center while en route so oxygen chamber is warm and ready']
+      },
+      {
+        id: 'kennel_cough',
+        name: 'Honking Cough after Boarding or Dog Park',
+        urgency: 'vet_soon',
+        redFlags: ['Pet becomes lethargic or develops high fever (>103°F)', 'Yellow/green nasal discharge or crackling breath sounds (secondary pneumonia)'],
+        advice: 'Common canine infectious tracheobronchitis (Kennel Cough). Isolate from other dogs immediately to prevent contagion.',
+        immediateSteps: ['Use a chest harness instead of neck collar to relieve trachea pressure', 'Run a hot bathroom shower and let pet breathe steam for 10 minutes', 'Book clinical exam for cough suppressants or antibiotics']
+      }
+    ]
+  },
+  {
+    id: 'mobility',
+    label: 'Limping & Musculoskeletal',
+    icon: 'Footprints',
+    symptoms: [
+      {
+        id: 'non_weight_bearing',
+        name: 'Sudden Complete Inability to Walk / Limping',
+        urgency: 'vet_soon',
+        redFlags: ['Limb dangling at unnatural angle (suspected fracture)', 'Loss of deep pain sensation in toes', 'Paralysis of hind legs (Intervertebral Disc Disease / IVDD in Dachshunds/Frenchies)'],
+        advice: 'If back legs are paralyzed or pet cannot stand, treat as acute neurosurgical emergency (rush to neurologist ER within 12 hours).',
+        immediateSteps: ['Strict crate rest — do not allow stairs or jumping', 'Support belly with a rolled towel sling to go outside for bathroom', 'Do NEVER give human Ibuprofen, Tylenol, or Aspirin (toxic to pets)']
+      }
+    ]
+  },
+  {
+    id: 'eyes_ears',
+    label: 'Eyes, Ears & Head',
+    icon: 'Sparkles',
+    symptoms: [
+      {
+        id: 'eye_squinting',
+        name: 'Squinting, Pawing at Eye, or Cloudy Cornea',
+        urgency: 'vet_soon',
+        redFlags: ['Eye bulging forward (proptosis)', 'Visible scratch, corneal ulcer, or yellow purulent discharge', 'Unequal pupil sizes'],
+        advice: 'Eyes deteriorate rapidly. A corneal scratch can ulcerate and rupture within 24-48 hours if left untreated.',
+        immediateSteps: ['Put an Elizabethan cone collar on pet to prevent clawing', 'Flush gently with sterile saline eyewash (NOT human redness drops like Visine)', 'Seek veterinary fluorescein stain check today']
+      },
+      {
+        id: 'head_shaking',
+        name: 'Vigorous Head Shaking & Ear Scratching',
+        urgency: 'monitor',
+        redFlags: ['Ear flap swollen like a pillow (aural hematoma)', 'Loss of balance, head tilt, or walking in circles (inner ear/vestibular issue)'],
+        advice: 'Usually ear mites, yeast, or bacterial otitis externa. Clean ear canal gently with pet antiseptic flush and schedule routine vet visit.',
+        immediateSteps: ['Do not stick Q-tips down into ear canal', 'Note whether odor is sweet/corn-chip (yeast) or sour (bacteria)', 'Schedule vet exam for ear cytology slide']
+      }
+    ]
+  }
+];
+
+
 export const emergencyClinics = [
   {
     id: 'sos-1',
@@ -644,6 +2044,339 @@ export const emergencyClinics = [
   }
 ];
 
+// ============================================================================
+// Daily Care & Routine Trackers (Feeding, Meds, Walks & Hydration)
+// ============================================================================
+export const initialDailyRoutines = {
+  'pet-1': {
+    feeding: [
+      { id: 'f-1', meal: 'Morning Breakfast', time: '07:30 AM', portion: '1.25 cups', food: 'Royal Canin Adult Golden', completed: true, timestamp: '07:42 AM' },
+      { id: 'f-2', meal: 'Evening Dinner', time: '06:30 PM', portion: '1.25 cups', food: 'Royal Canin Adult Golden + Bone Broth topper', completed: false }
+    ],
+    medications: [
+      { id: 'm-1', name: 'Apoquel (Oclacitinib)', dosage: '16mg', schedule: 'Morning with breakfast', taken: true, streak: 14, notes: 'For seasonal pollen allergy' },
+      { id: 'm-2', name: 'Dasuquin Joint Chews', dosage: '1 chew', schedule: 'Evening with dinner', taken: false, streak: 28, notes: 'Glucosamine & chondroitin support' }
+    ],
+    walks: [
+      { id: 'w-1', time: '07:15 AM', duration: '35 mins', distance: '2.4 km', potty: 'Both (Pee & Poop)', notes: 'Played fetch at the park' },
+      { id: 'w-2', time: '01:00 PM', duration: '15 mins', distance: '0.9 km', potty: 'Pee only', notes: 'Midday sunny stroll' }
+    ],
+    targetWalks: 3,
+    targetDistanceKm: 4.5,
+    hydration: { bowlsRefreshed: true, lastRefillTime: '08:00 AM' }
+  },
+  'pet-2': {
+    feeding: [
+      { id: 'f-201', meal: 'Morning Wet Pouch', time: '08:00 AM', portion: '1 pouch (85g)', food: "Hill's Science Diet Hairball Wet", completed: true, timestamp: '08:05 AM' },
+      { id: 'f-202', meal: 'Evening Kibble', time: '07:00 PM', portion: '1/2 cup', food: "Hill's Science Diet Indoor Hairball Dry", completed: false }
+    ],
+    medications: [
+      { id: 'm-201', name: 'Optixcare L-Lysine Gel', dosage: '0.5 cm ribbon', schedule: 'Twice daily', taken: true, streak: 9, notes: 'Tear duct immunity' }
+    ],
+    walks: [
+      { id: 'w-201', time: '11:00 AM', duration: '20 mins', distance: '0.3 km', potty: 'Litter box clean', notes: 'Laser pointer & feather wand sprints' }
+    ],
+    targetWalks: 1,
+    targetDistanceKm: 0.5,
+    hydration: { bowlsRefreshed: true, lastRefillTime: '08:15 AM' }
+  },
+  'pet-3': {
+    feeding: [
+      { id: 'f-301', meal: 'Morning Breakfast', time: '07:00 AM', portion: '1 cup', food: 'Purina Pro Plan Sensitive Salmon', completed: true, timestamp: '07:15 AM' },
+      { id: 'f-302', meal: 'Evening Dinner', time: '06:00 PM', portion: '1 cup', food: 'Purina Pro Plan Sensitive Salmon', completed: false }
+    ],
+    medications: [
+      { id: 'm-301', name: 'Probiotic Powder (FortiFlora)', dosage: '1 sachet', schedule: 'Mixed into dinner', taken: false, streak: 6, notes: 'Sensitive stomach gut balance' }
+    ],
+    walks: [
+      { id: 'w-301', time: '07:45 AM', duration: '25 mins', distance: '1.4 km', potty: 'Both (Pee & Poop)', notes: 'Cool morning walk before pavement heats up' }
+    ],
+    targetWalks: 2,
+    targetDistanceKm: 2.5,
+    hydration: { bowlsRefreshed: true, lastRefillTime: '07:20 AM' }
+  },
+  'pet-4': {
+    feeding: [
+      { id: 'f-401', meal: 'Morning Harrison\'s Pellets', time: '08:30 AM', portion: '2 tbsp', food: 'Harrison\'s Super Fine Pellets', completed: true, timestamp: '08:35 AM' },
+      { id: 'f-402', meal: 'Afternoon Fresh Treat', time: '02:00 PM', portion: '1 slice', food: 'Organic Papaya & Bell Pepper seeds', completed: true, timestamp: '02:10 PM' }
+    ],
+    medications: [],
+    walks: [
+      { id: 'w-401', time: '10:00 AM', duration: '45 mins', distance: '0 km', potty: 'Liner checked', notes: 'Supervised out-of-cage free flight in living room' }
+    ],
+    targetWalks: 1,
+    targetDistanceKm: 0,
+    hydration: { bowlsRefreshed: true, lastRefillTime: '08:30 AM' }
+  }
+};
+
+// ============================================================================
+// Grooming & Preventative Hygiene Tracking
+// ============================================================================
+export const initialGrooming = {
+  'pet-1': [
+    { id: 'gr-1', title: 'Nail Clipping & Grinding', intervalDays: 21, lastDone: '2026-10-20', nextDue: '2026-11-10', category: 'Nails', notes: 'Keep quick visible under bright light' },
+    { id: 'gr-2', title: 'Ear Canal Wipe & Flush', intervalDays: 14, lastDone: '2026-10-28', nextDue: '2026-11-11', category: 'Ears', notes: 'Check for yeast scent or redness' },
+    { id: 'gr-3', title: 'Teeth Brushing with Enzymatic Paste', intervalDays: 2, lastDone: '2026-11-02', nextDue: '2026-11-04', category: 'Dental', notes: 'Poultry flavor enzymatic gel' },
+    { id: 'gr-4', title: 'Undercoat De-shedding & Warm Bath', intervalDays: 28, lastDone: '2026-10-14', nextDue: '2026-11-11', category: 'Coat', notes: 'High-velocity blow dry for dead fur' },
+    { id: 'gr-5', title: 'NexGard Flea & Tick Monthly Chew', intervalDays: 30, lastDone: '2026-10-12', nextDue: '2026-11-11', category: 'Parasite', notes: 'Chewable tablet with meal' }
+  ],
+  'pet-2': [
+    { id: 'gr-201', title: 'Facial Folds & Tear Duct Saline Wipe', intervalDays: 1, lastDone: '2026-11-03', nextDue: '2026-11-04', category: 'Eyes', notes: 'Prevents copper tear staining' },
+    { id: 'gr-202', title: 'Full Coat Slicker Comb-Out', intervalDays: 1, lastDone: '2026-11-02', nextDue: '2026-11-03', category: 'Coat', notes: 'Prevents armpit & belly mats' },
+    { id: 'gr-203', title: 'Front Claw Trim', intervalDays: 21, lastDone: '2026-10-18', nextDue: '2026-11-08', category: 'Nails', notes: 'Cat nail clippers only' }
+  ],
+  'pet-3': [
+    { id: 'gr-301', title: 'Facial Wrinkle Antiseptic Balm', intervalDays: 2, lastDone: '2026-11-02', nextDue: '2026-11-04', category: 'Skin', notes: 'Keep skin folds clean & dry' },
+    { id: 'gr-302', title: 'Nose Leather & Paw Butter', intervalDays: 7, lastDone: '2026-10-31', nextDue: '2026-11-07', category: 'Paws', notes: 'Prevents hyperkeratosis crust' },
+    { id: 'gr-303', title: 'Ear Canal Disinfection', intervalDays: 14, lastDone: '2026-10-25', nextDue: '2026-11-08', category: 'Ears', notes: 'Bat ears prone to wax buildup' }
+  ],
+  'pet-4': [
+    { id: 'gr-401', title: 'Warm Water Feather Mist Shower', intervalDays: 2, lastDone: '2026-11-02', nextDue: '2026-11-04', category: 'Feathers', notes: 'Encourages natural preening' },
+    { id: 'gr-402', title: 'Beak Condition Check & Cuttlebone', intervalDays: 30, lastDone: '2026-10-15', nextDue: '2026-11-14', category: 'Beak', notes: 'Natural calcium wear' }
+  ]
+};
+
+// ============================================================================
+// Comprehensive Pet Toxic vs Safe Foods Database
+// ============================================================================
+export const toxicFoodDatabase = [
+  {
+    name: 'Xylitol (Birch Sweetener)',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Dogs (Extremely Fatal)',
+    category: 'Sweets & Additives',
+    description: 'Found in sugar-free gum, peanut butter, syrups, and baked goods. Causes instant massive insulin surge, hypoglycemic collapse, and acute liver failure.',
+    symptoms: 'Vomiting, loss of coordination, seizures, collapse within 30-60 mins.',
+    action: 'Rush to Emergency ER immediately. Induce emesis ONLY under vet direction.'
+  },
+  {
+    name: 'Dark Chocolate & Cocoa',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Sweets & Additives',
+    description: 'Contains theobromine and caffeine. Dogs cannot metabolize methylxanthines, leading to cardiac arrhythmia and neurotoxicity.',
+    symptoms: 'Extreme panting, hyperactivity, vomiting, rapid irregular heartbeat, seizures.',
+    action: 'ER emergency triage. Save package wrapper to calculate exact theobromine dose.'
+  },
+  {
+    name: 'Grapes & Raisins',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Dogs',
+    category: 'Fruits',
+    description: 'Tartaric acid content causes unpredictable idiosyncratic acute renal failure. Even a single raisin can cause lethal toxicity in sensitive canines.',
+    symptoms: 'Lethargy, abdominal pain, vomiting, cessation of urination (anuria).',
+    action: 'Immediate veterinary fluid diuresis within 2 hours of ingestion.'
+  },
+  {
+    name: 'Lilies (All Varieties)',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Cats (100% Fatal Threat)',
+    category: 'Plants & Flora',
+    description: 'Even licking pollen grains or drinking flower vase water triggers fatal feline kidney failure in 36-72 hours.',
+    symptoms: 'Drooling, vomiting, loss of appetite, acute dehydration, kidney failure.',
+    action: 'Rush cat to 24/7 ER immediately for aggressive 48-hour IV fluid therapy.'
+  },
+  {
+    name: 'Onions, Garlic & Chives',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Vegetables & Seasonings',
+    description: 'Thiosulfates and disulfides destroy red blood cells (hemolytic anemia, Heinz body formation). Powdered forms are 5x more concentrated.',
+    symptoms: 'Pale or jaundiced gums, dark orange/red urine, weakness, rapid breathing.',
+    action: 'Contact veterinary clinic immediately. Blood transfusion may be required.'
+  },
+  {
+    name: 'Macadamia Nuts',
+    safety: 'High Hazard',
+    speciesRisk: 'Dogs',
+    category: 'Nuts & Seeds',
+    description: 'Unknown toxin targets canine nervous and neuromuscular systems.',
+    symptoms: 'Hind leg weakness, inability to stand, tremors, high fever, joint swelling.',
+    action: 'Call emergency vet. Symptom management with muscle relaxants and IV fluids.'
+  },
+  {
+    name: 'Cooked Bones (Poultry / Steak)',
+    safety: 'High Hazard',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Meats & Bones',
+    description: 'Cooked bones become brittle and splinter into needle-sharp shards that pierce the stomach, intestines, or lodge in the esophagus.',
+    symptoms: 'Choking, retching, bloody stool, acute peritonitis, whimpering.',
+    action: 'Do NOT induce vomiting (shards lacerate on way back up). Call ER for x-ray.'
+  },
+  {
+    name: 'Avocado',
+    safety: 'Moderate Hazard',
+    speciesRisk: 'Birds (Fatal), Dogs (Pit Choking)',
+    category: 'Fruits',
+    description: 'Contains persin, a fungicidal toxin harmless to humans but lethal to birds (cardiac necrosis). In dogs, large pit poses acute intestinal obstruction risk.',
+    symptoms: 'Birds: Respiratory distress, heart failure. Dogs: Intestinal blockage.',
+    action: 'Never feed avocado to birds. Watch for blockage symptoms in dogs.'
+  },
+  {
+    name: 'Dairy / Cow Milk',
+    safety: 'Caution',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Dairy',
+    description: 'Most adult dogs and cats are lactose intolerant. High lactose causes acute gastrointestinal distress and bloating.',
+    symptoms: 'Soft stool, diarrhea, flatulence, abdominal rumbling.',
+    action: 'Feed lactose-free goat milk or pet-formulated probiotic yogurt only.'
+  },
+  {
+    name: 'Bacon & High-Fat Scraps',
+    safety: 'Caution',
+    speciesRisk: 'Dogs',
+    category: 'Meats & Bones',
+    description: 'Excess dietary fat triggers acute pancreatitis — an agonizing, life-threatening inflammation of the digestive enzymes.',
+    symptoms: 'Severe hunching ("prayer pose"), severe abdominal pain, projectile vomiting.',
+    action: 'Avoid table scraps. Seek vet care if hunching and vomiting occur.'
+  },
+  {
+    name: 'Fresh Blueberries',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs, Cats & Birds',
+    category: 'Fruits',
+    description: 'Superfood packed with antioxidants (anthocyanins), vitamin C, and fiber. Excellent low-calorie reward treats.',
+    symptoms: 'None when fed in moderation (10% daily caloric limit).',
+    action: 'Great frozen for summer treats or training rewards.'
+  },
+  {
+    name: 'Plain Pumpkin (Puree)',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Vegetables & Seasonings',
+    description: 'Rich in soluble fiber and beta carotene. Clinically recommended by vets to normalize both mild diarrhea and constipation.',
+    symptoms: 'Helps firm stool and soothe stomach lining.',
+    action: 'Use 100% pure canned pumpkin (NOT pumpkin pie spice mix).'
+  },
+  {
+    name: 'Cooked Salmon & Fish Oil',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Meats & Bones',
+    description: 'Loaded with EPA/DHA Omega-3 fatty acids for joint lubrication, glossy fur, and heart support. Must be plain, unseasoned, and thoroughly cooked.',
+    symptoms: 'Promotes healthy coat and reduces skin allergies.',
+    action: 'Never feed raw salmon (risk of salmon poisoning flukes).'
+  },
+  {
+    name: 'Crunchy Carrots',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs & Birds',
+    category: 'Vegetables & Seasonings',
+    description: 'Low-calorie, rich in vitamin A, and provides natural mechanical tartar scrubbing for teeth when gnawed raw.',
+    symptoms: 'Zero toxicity, excellent chewing enrichment.',
+    action: 'Cut into bite-sized chunks for smaller dogs to prevent choking.'
+  },
+  {
+    name: 'Seedless Watermelon',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs & Birds',
+    category: 'Fruits',
+    description: '92% water with potassium, lycopene, and vitamin A. Superb for hot day hydration.',
+    symptoms: 'Refreshing hydration.',
+    action: 'Remove all black seeds and rind (which can cause intestinal blockage).'
+  }
+];
+
+// ============================================================================
+// Interactive Symptom Triage Clinical Decision Engine
+// ============================================================================
+export const symptomTriageCategories = [
+  {
+    id: 'digestive',
+    label: 'Digestive & Stomach',
+    icon: 'Soup',
+    symptoms: [
+      {
+        id: 'vomiting_repeated',
+        name: 'Repeated Vomiting (>2 times in 6 hours)',
+        urgency: 'emergency',
+        redFlags: ['Unproductive retching with bloated tight abdomen (suspected GDV / bloat)', 'Vomiting blood or coffee-ground substance', 'Extreme lethargy or unable to stand'],
+        advice: 'Withhold food immediately. Continuous vomiting risks fatal dehydration and electrolyte collapse. Transport to 24/7 ER.',
+        immediateSteps: ['Check gum color: healthy is salmon pink, pale/white indicates shock', 'Keep head low during transport to prevent aspiration pneumonia', 'Do not administer human anti-emetics']
+      },
+      {
+        id: 'mild_diarrhea',
+        name: 'Mild Loose Stool (Eating & drinking normally)',
+        urgency: 'monitor',
+        redFlags: ['Black tarry stool (melena) or frank red blood', 'Pet becomes dull, feverish, or refuses water', 'Persists longer than 48 hours'],
+        advice: 'Likely dietary indiscretion or mild stress. Feed bland diet (boiled chicken breast and plain white rice or pumpkin) for 24-48 hours.',
+        immediateSteps: ['Ensure unlimited fresh cool water to avoid dehydration', 'Add a sachet of pet probiotics to food', 'Collect a clean stool sample in a ziplock bag if vet visit is needed']
+      },
+      {
+        id: 'foreign_ingestion',
+        name: 'Swallowed Inedible Object (Socks, Toys, String)',
+        urgency: 'vet_soon',
+        redFlags: ['Linear foreign body (strings/yarn in cats) — NEVER pull string from mouth or rectum!', 'Abdominal pain upon light touch', 'Vomiting up water immediately after drinking'],
+        advice: 'Contact vet within 2-4 hours. Endoscopy can retrieve objects before they pass into lower intestines where surgery is required.',
+        immediateSteps: ['Do not induce vomiting if object is sharp, caustic, or linear', 'Note exact time and description of item ingested', 'Call clinic ahead so x-ray suite can be prepped']
+      }
+    ]
+  },
+  {
+    id: 'respiratory',
+    label: 'Breathing & Coughing',
+    icon: 'Activity',
+    symptoms: [
+      {
+        id: 'open_mouth_breathing',
+        name: 'Cats Open-Mouth Breathing / Canine Gasping',
+        urgency: 'emergency',
+        redFlags: ['Cats NEVER normally pant or breathe with mouth open (critical respiratory distress)', 'Blue, purple, or gray tongue and gums (cyanosis)', 'Flared nostrils with heavy stomach movement'],
+        advice: 'LIFE-THREATENING EMERGENCY. Oxygen starvation occurs rapidly. Transport pet immediately in a cool, quiet vehicle.',
+        immediateSteps: ['Keep pet as calm as possible (stress worsens airway collapse)', 'Run vehicle AC at full blast', 'Call the emergency trauma center while en route so oxygen chamber is warm and ready']
+      },
+      {
+        id: 'kennel_cough',
+        name: 'Honking Cough after Boarding or Dog Park',
+        urgency: 'vet_soon',
+        redFlags: ['Pet becomes lethargic or develops high fever (>103°F)', 'Yellow/green nasal discharge or crackling breath sounds (secondary pneumonia)'],
+        advice: 'Common canine infectious tracheobronchitis (Kennel Cough). Isolate from other dogs immediately to prevent contagion.',
+        immediateSteps: ['Use a chest harness instead of neck collar to relieve trachea pressure', 'Run a hot bathroom shower and let pet breathe steam for 10 minutes', 'Book clinical exam for cough suppressants or antibiotics']
+      }
+    ]
+  },
+  {
+    id: 'mobility',
+    label: 'Limping & Musculoskeletal',
+    icon: 'Footprints',
+    symptoms: [
+      {
+        id: 'non_weight_bearing',
+        name: 'Sudden Complete Inability to Walk / Limping',
+        urgency: 'vet_soon',
+        redFlags: ['Limb dangling at unnatural angle (suspected fracture)', 'Loss of deep pain sensation in toes', 'Paralysis of hind legs (Intervertebral Disc Disease / IVDD in Dachshunds/Frenchies)'],
+        advice: 'If back legs are paralyzed or pet cannot stand, treat as acute neurosurgical emergency (rush to neurologist ER within 12 hours).',
+        immediateSteps: ['Strict crate rest — do not allow stairs or jumping', 'Support belly with a rolled towel sling to go outside for bathroom', 'Do NEVER give human Ibuprofen, Tylenol, or Aspirin (toxic to pets)']
+      }
+    ]
+  },
+  {
+    id: 'eyes_ears',
+    label: 'Eyes, Ears & Head',
+    icon: 'Sparkles',
+    symptoms: [
+      {
+        id: 'eye_squinting',
+        name: 'Squinting, Pawing at Eye, or Cloudy Cornea',
+        urgency: 'vet_soon',
+        redFlags: ['Eye bulging forward (proptosis)', 'Visible scratch, corneal ulcer, or yellow purulent discharge', 'Unequal pupil sizes'],
+        advice: 'Eyes deteriorate rapidly. A corneal scratch can ulcerate and rupture within 24-48 hours if left untreated.',
+        immediateSteps: ['Put an Elizabethan cone collar on pet to prevent clawing', 'Flush gently with sterile saline eyewash (NOT human redness drops like Visine)', 'Seek veterinary fluorescein stain check today']
+      },
+      {
+        id: 'head_shaking',
+        name: 'Vigorous Head Shaking & Ear Scratching',
+        urgency: 'monitor',
+        redFlags: ['Ear flap swollen like a pillow (aural hematoma)', 'Loss of balance, head tilt, or walking in circles (inner ear/vestibular issue)'],
+        advice: 'Usually ear mites, yeast, or bacterial otitis externa. Clean ear canal gently with pet antiseptic flush and schedule routine vet visit.',
+        immediateSteps: ['Do not stick Q-tips down into ear canal', 'Note whether odor is sweet/corn-chip (yeast) or sour (bacteria)', 'Schedule vet exam for ear cytology slide']
+      }
+    ]
+  }
+];
+
+
 export const emergencyFirstAidGuide = [
   {
     title: 'Top Toxic Ingestion Threats',
@@ -682,3 +2415,669 @@ export const emergencyFirstAidGuide = [
     ]
   }
 ];
+
+
+// ============================================================================
+// Daily Care & Routine Trackers (Feeding, Meds, Walks & Hydration)
+// ============================================================================
+export const initialDailyRoutines = {
+  'pet-1': {
+    feeding: [
+      { id: 'f-1', meal: 'Morning Breakfast', time: '07:30 AM', portion: '1.25 cups', food: 'Royal Canin Adult Golden', completed: true, timestamp: '07:42 AM' },
+      { id: 'f-2', meal: 'Evening Dinner', time: '06:30 PM', portion: '1.25 cups', food: 'Royal Canin Adult Golden + Bone Broth topper', completed: false }
+    ],
+    medications: [
+      { id: 'm-1', name: 'Apoquel (Oclacitinib)', dosage: '16mg', schedule: 'Morning with breakfast', taken: true, streak: 14, notes: 'For seasonal pollen allergy' },
+      { id: 'm-2', name: 'Dasuquin Joint Chews', dosage: '1 chew', schedule: 'Evening with dinner', taken: false, streak: 28, notes: 'Glucosamine & chondroitin support' }
+    ],
+    walks: [
+      { id: 'w-1', time: '07:15 AM', duration: '35 mins', distance: '2.4 km', potty: 'Both (Pee & Poop)', notes: 'Played fetch at the park' },
+      { id: 'w-2', time: '01:00 PM', duration: '15 mins', distance: '0.9 km', potty: 'Pee only', notes: 'Midday sunny stroll' }
+    ],
+    targetWalks: 3,
+    targetDistanceKm: 4.5,
+    hydration: { bowlsRefreshed: true, lastRefillTime: '08:00 AM' }
+  },
+  'pet-2': {
+    feeding: [
+      { id: 'f-201', meal: 'Morning Wet Pouch', time: '08:00 AM', portion: '1 pouch (85g)', food: "Hill's Science Diet Hairball Wet", completed: true, timestamp: '08:05 AM' },
+      { id: 'f-202', meal: 'Evening Kibble', time: '07:00 PM', portion: '1/2 cup', food: "Hill's Science Diet Indoor Hairball Dry", completed: false }
+    ],
+    medications: [
+      { id: 'm-201', name: 'Optixcare L-Lysine Gel', dosage: '0.5 cm ribbon', schedule: 'Twice daily', taken: true, streak: 9, notes: 'Tear duct immunity' }
+    ],
+    walks: [
+      { id: 'w-201', time: '11:00 AM', duration: '20 mins', distance: '0.3 km', potty: 'Litter box clean', notes: 'Laser pointer & feather wand sprints' }
+    ],
+    targetWalks: 1,
+    targetDistanceKm: 0.5,
+    hydration: { bowlsRefreshed: true, lastRefillTime: '08:15 AM' }
+  },
+  'pet-3': {
+    feeding: [
+      { id: 'f-301', meal: 'Morning Breakfast', time: '07:00 AM', portion: '1 cup', food: 'Purina Pro Plan Sensitive Salmon', completed: true, timestamp: '07:15 AM' },
+      { id: 'f-302', meal: 'Evening Dinner', time: '06:00 PM', portion: '1 cup', food: 'Purina Pro Plan Sensitive Salmon', completed: false }
+    ],
+    medications: [
+      { id: 'm-301', name: 'Probiotic Powder (FortiFlora)', dosage: '1 sachet', schedule: 'Mixed into dinner', taken: false, streak: 6, notes: 'Sensitive stomach gut balance' }
+    ],
+    walks: [
+      { id: 'w-301', time: '07:45 AM', duration: '25 mins', distance: '1.4 km', potty: 'Both (Pee & Poop)', notes: 'Cool morning walk before pavement heats up' }
+    ],
+    targetWalks: 2,
+    targetDistanceKm: 2.5,
+    hydration: { bowlsRefreshed: true, lastRefillTime: '07:20 AM' }
+  },
+  'pet-4': {
+    feeding: [
+      { id: 'f-401', meal: 'Morning Harrison\'s Pellets', time: '08:30 AM', portion: '2 tbsp', food: 'Harrison\'s Super Fine Pellets', completed: true, timestamp: '08:35 AM' },
+      { id: 'f-402', meal: 'Afternoon Fresh Treat', time: '02:00 PM', portion: '1 slice', food: 'Organic Papaya & Bell Pepper seeds', completed: true, timestamp: '02:10 PM' }
+    ],
+    medications: [],
+    walks: [
+      { id: 'w-401', time: '10:00 AM', duration: '45 mins', distance: '0 km', potty: 'Liner checked', notes: 'Supervised out-of-cage free flight in living room' }
+    ],
+    targetWalks: 1,
+    targetDistanceKm: 0,
+    hydration: { bowlsRefreshed: true, lastRefillTime: '08:30 AM' }
+  }
+};
+
+// ============================================================================
+// Grooming & Preventative Hygiene Tracking
+// ============================================================================
+export const initialGrooming = {
+  'pet-1': [
+    { id: 'gr-1', title: 'Nail Clipping & Grinding', intervalDays: 21, lastDone: '2026-10-20', nextDue: '2026-11-10', category: 'Nails', notes: 'Keep quick visible under bright light' },
+    { id: 'gr-2', title: 'Ear Canal Wipe & Flush', intervalDays: 14, lastDone: '2026-10-28', nextDue: '2026-11-11', category: 'Ears', notes: 'Check for yeast scent or redness' },
+    { id: 'gr-3', title: 'Teeth Brushing with Enzymatic Paste', intervalDays: 2, lastDone: '2026-11-02', nextDue: '2026-11-04', category: 'Dental', notes: 'Poultry flavor enzymatic gel' },
+    { id: 'gr-4', title: 'Undercoat De-shedding & Warm Bath', intervalDays: 28, lastDone: '2026-10-14', nextDue: '2026-11-11', category: 'Coat', notes: 'High-velocity blow dry for dead fur' },
+    { id: 'gr-5', title: 'NexGard Flea & Tick Monthly Chew', intervalDays: 30, lastDone: '2026-10-12', nextDue: '2026-11-11', category: 'Parasite', notes: 'Chewable tablet with meal' }
+  ],
+  'pet-2': [
+    { id: 'gr-201', title: 'Facial Folds & Tear Duct Saline Wipe', intervalDays: 1, lastDone: '2026-11-03', nextDue: '2026-11-04', category: 'Eyes', notes: 'Prevents copper tear staining' },
+    { id: 'gr-202', title: 'Full Coat Slicker Comb-Out', intervalDays: 1, lastDone: '2026-11-02', nextDue: '2026-11-03', category: 'Coat', notes: 'Prevents armpit & belly mats' },
+    { id: 'gr-203', title: 'Front Claw Trim', intervalDays: 21, lastDone: '2026-10-18', nextDue: '2026-11-08', category: 'Nails', notes: 'Cat nail clippers only' }
+  ],
+  'pet-3': [
+    { id: 'gr-301', title: 'Facial Wrinkle Antiseptic Balm', intervalDays: 2, lastDone: '2026-11-02', nextDue: '2026-11-04', category: 'Skin', notes: 'Keep skin folds clean & dry' },
+    { id: 'gr-302', title: 'Nose Leather & Paw Butter', intervalDays: 7, lastDone: '2026-10-31', nextDue: '2026-11-07', category: 'Paws', notes: 'Prevents hyperkeratosis crust' },
+    { id: 'gr-303', title: 'Ear Canal Disinfection', intervalDays: 14, lastDone: '2026-10-25', nextDue: '2026-11-08', category: 'Ears', notes: 'Bat ears prone to wax buildup' }
+  ],
+  'pet-4': [
+    { id: 'gr-401', title: 'Warm Water Feather Mist Shower', intervalDays: 2, lastDone: '2026-11-02', nextDue: '2026-11-04', category: 'Feathers', notes: 'Encourages natural preening' },
+    { id: 'gr-402', title: 'Beak Condition Check & Cuttlebone', intervalDays: 30, lastDone: '2026-10-15', nextDue: '2026-11-14', category: 'Beak', notes: 'Natural calcium wear' }
+  ]
+};
+
+// ============================================================================
+// Comprehensive Pet Toxic vs Safe Foods Database
+// ============================================================================
+export const toxicFoodDatabase = [
+  {
+    name: 'Xylitol (Birch Sweetener)',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Dogs (Extremely Fatal)',
+    category: 'Sweets & Additives',
+    description: 'Found in sugar-free gum, peanut butter, syrups, and baked goods. Causes instant massive insulin surge, hypoglycemic collapse, and acute liver failure.',
+    symptoms: 'Vomiting, loss of coordination, seizures, collapse within 30-60 mins.',
+    action: 'Rush to Emergency ER immediately. Induce emesis ONLY under vet direction.'
+  },
+  {
+    name: 'Dark Chocolate & Cocoa',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Sweets & Additives',
+    description: 'Contains theobromine and caffeine. Dogs cannot metabolize methylxanthines, leading to cardiac arrhythmia and neurotoxicity.',
+    symptoms: 'Extreme panting, hyperactivity, vomiting, rapid irregular heartbeat, seizures.',
+    action: 'ER emergency triage. Save package wrapper to calculate exact theobromine dose.'
+  },
+  {
+    name: 'Grapes & Raisins',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Dogs',
+    category: 'Fruits',
+    description: 'Tartaric acid content causes unpredictable idiosyncratic acute renal failure. Even a single raisin can cause lethal toxicity in sensitive canines.',
+    symptoms: 'Lethargy, abdominal pain, vomiting, cessation of urination (anuria).',
+    action: 'Immediate veterinary fluid diuresis within 2 hours of ingestion.'
+  },
+  {
+    name: 'Lilies (All Varieties)',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Cats (100% Fatal Threat)',
+    category: 'Plants & Flora',
+    description: 'Even licking pollen grains or drinking flower vase water triggers fatal feline kidney failure in 36-72 hours.',
+    symptoms: 'Drooling, vomiting, loss of appetite, acute dehydration, kidney failure.',
+    action: 'Rush cat to 24/7 ER immediately for aggressive 48-hour IV fluid therapy.'
+  },
+  {
+    name: 'Onions, Garlic & Chives',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Vegetables & Seasonings',
+    description: 'Thiosulfates and disulfides destroy red blood cells (hemolytic anemia, Heinz body formation). Powdered forms are 5x more concentrated.',
+    symptoms: 'Pale or jaundiced gums, dark orange/red urine, weakness, rapid breathing.',
+    action: 'Contact veterinary clinic immediately. Blood transfusion may be required.'
+  },
+  {
+    name: 'Macadamia Nuts',
+    safety: 'High Hazard',
+    speciesRisk: 'Dogs',
+    category: 'Nuts & Seeds',
+    description: 'Unknown toxin targets canine nervous and neuromuscular systems.',
+    symptoms: 'Hind leg weakness, inability to stand, tremors, high fever, joint swelling.',
+    action: 'Call emergency vet. Symptom management with muscle relaxants and IV fluids.'
+  },
+  {
+    name: 'Cooked Bones (Poultry / Steak)',
+    safety: 'High Hazard',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Meats & Bones',
+    description: 'Cooked bones become brittle and splinter into needle-sharp shards that pierce the stomach, intestines, or lodge in the esophagus.',
+    symptoms: 'Choking, retching, bloody stool, acute peritonitis, whimpering.',
+    action: 'Do NOT induce vomiting (shards lacerate on way back up). Call ER for x-ray.'
+  },
+  {
+    name: 'Avocado',
+    safety: 'Moderate Hazard',
+    speciesRisk: 'Birds (Fatal), Dogs (Pit Choking)',
+    category: 'Fruits',
+    description: 'Contains persin, a fungicidal toxin harmless to humans but lethal to birds (cardiac necrosis). In dogs, large pit poses acute intestinal obstruction risk.',
+    symptoms: 'Birds: Respiratory distress, heart failure. Dogs: Intestinal blockage.',
+    action: 'Never feed avocado to birds. Watch for blockage symptoms in dogs.'
+  },
+  {
+    name: 'Dairy / Cow Milk',
+    safety: 'Caution',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Dairy',
+    description: 'Most adult dogs and cats are lactose intolerant. High lactose causes acute gastrointestinal distress and bloating.',
+    symptoms: 'Soft stool, diarrhea, flatulence, abdominal rumbling.',
+    action: 'Feed lactose-free goat milk or pet-formulated probiotic yogurt only.'
+  },
+  {
+    name: 'Bacon & High-Fat Scraps',
+    safety: 'Caution',
+    speciesRisk: 'Dogs',
+    category: 'Meats & Bones',
+    description: 'Excess dietary fat triggers acute pancreatitis — an agonizing, life-threatening inflammation of the digestive enzymes.',
+    symptoms: 'Severe hunching ("prayer pose"), severe abdominal pain, projectile vomiting.',
+    action: 'Avoid table scraps. Seek vet care if hunching and vomiting occur.'
+  },
+  {
+    name: 'Fresh Blueberries',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs, Cats & Birds',
+    category: 'Fruits',
+    description: 'Superfood packed with antioxidants (anthocyanins), vitamin C, and fiber. Excellent low-calorie reward treats.',
+    symptoms: 'None when fed in moderation (10% daily caloric limit).',
+    action: 'Great frozen for summer treats or training rewards.'
+  },
+  {
+    name: 'Plain Pumpkin (Puree)',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Vegetables & Seasonings',
+    description: 'Rich in soluble fiber and beta carotene. Clinically recommended by vets to normalize both mild diarrhea and constipation.',
+    symptoms: 'Helps firm stool and soothe stomach lining.',
+    action: 'Use 100% pure canned pumpkin (NOT pumpkin pie spice mix).'
+  },
+  {
+    name: 'Cooked Salmon & Fish Oil',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Meats & Bones',
+    description: 'Loaded with EPA/DHA Omega-3 fatty acids for joint lubrication, glossy fur, and heart support. Must be plain, unseasoned, and thoroughly cooked.',
+    symptoms: 'Promotes healthy coat and reduces skin allergies.',
+    action: 'Never feed raw salmon (risk of salmon poisoning flukes).'
+  },
+  {
+    name: 'Crunchy Carrots',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs & Birds',
+    category: 'Vegetables & Seasonings',
+    description: 'Low-calorie, rich in vitamin A, and provides natural mechanical tartar scrubbing for teeth when gnawed raw.',
+    symptoms: 'Zero toxicity, excellent chewing enrichment.',
+    action: 'Cut into bite-sized chunks for smaller dogs to prevent choking.'
+  },
+  {
+    name: 'Seedless Watermelon',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs & Birds',
+    category: 'Fruits',
+    description: '92% water with potassium, lycopene, and vitamin A. Superb for hot day hydration.',
+    symptoms: 'Refreshing hydration.',
+    action: 'Remove all black seeds and rind (which can cause intestinal blockage).'
+  }
+];
+
+// ============================================================================
+// Interactive Symptom Triage Clinical Decision Engine
+// ============================================================================
+export const symptomTriageCategories = [
+  {
+    id: 'digestive',
+    label: 'Digestive & Stomach',
+    icon: 'Soup',
+    symptoms: [
+      {
+        id: 'vomiting_repeated',
+        name: 'Repeated Vomiting (>2 times in 6 hours)',
+        urgency: 'emergency',
+        redFlags: ['Unproductive retching with bloated tight abdomen (suspected GDV / bloat)', 'Vomiting blood or coffee-ground substance', 'Extreme lethargy or unable to stand'],
+        advice: 'Withhold food immediately. Continuous vomiting risks fatal dehydration and electrolyte collapse. Transport to 24/7 ER.',
+        immediateSteps: ['Check gum color: healthy is salmon pink, pale/white indicates shock', 'Keep head low during transport to prevent aspiration pneumonia', 'Do not administer human anti-emetics']
+      },
+      {
+        id: 'mild_diarrhea',
+        name: 'Mild Loose Stool (Eating & drinking normally)',
+        urgency: 'monitor',
+        redFlags: ['Black tarry stool (melena) or frank red blood', 'Pet becomes dull, feverish, or refuses water', 'Persists longer than 48 hours'],
+        advice: 'Likely dietary indiscretion or mild stress. Feed bland diet (boiled chicken breast and plain white rice or pumpkin) for 24-48 hours.',
+        immediateSteps: ['Ensure unlimited fresh cool water to avoid dehydration', 'Add a sachet of pet probiotics to food', 'Collect a clean stool sample in a ziplock bag if vet visit is needed']
+      },
+      {
+        id: 'foreign_ingestion',
+        name: 'Swallowed Inedible Object (Socks, Toys, String)',
+        urgency: 'vet_soon',
+        redFlags: ['Linear foreign body (strings/yarn in cats) — NEVER pull string from mouth or rectum!', 'Abdominal pain upon light touch', 'Vomiting up water immediately after drinking'],
+        advice: 'Contact vet within 2-4 hours. Endoscopy can retrieve objects before they pass into lower intestines where surgery is required.',
+        immediateSteps: ['Do not induce vomiting if object is sharp, caustic, or linear', 'Note exact time and description of item ingested', 'Call clinic ahead so x-ray suite can be prepped']
+      }
+    ]
+  },
+  {
+    id: 'respiratory',
+    label: 'Breathing & Coughing',
+    icon: 'Activity',
+    symptoms: [
+      {
+        id: 'open_mouth_breathing',
+        name: 'Cats Open-Mouth Breathing / Canine Gasping',
+        urgency: 'emergency',
+        redFlags: ['Cats NEVER normally pant or breathe with mouth open (critical respiratory distress)', 'Blue, purple, or gray tongue and gums (cyanosis)', 'Flared nostrils with heavy stomach movement'],
+        advice: 'LIFE-THREATENING EMERGENCY. Oxygen starvation occurs rapidly. Transport pet immediately in a cool, quiet vehicle.',
+        immediateSteps: ['Keep pet as calm as possible (stress worsens airway collapse)', 'Run vehicle AC at full blast', 'Call the emergency trauma center while en route so oxygen chamber is warm and ready']
+      },
+      {
+        id: 'kennel_cough',
+        name: 'Honking Cough after Boarding or Dog Park',
+        urgency: 'vet_soon',
+        redFlags: ['Pet becomes lethargic or develops high fever (>103°F)', 'Yellow/green nasal discharge or crackling breath sounds (secondary pneumonia)'],
+        advice: 'Common canine infectious tracheobronchitis (Kennel Cough). Isolate from other dogs immediately to prevent contagion.',
+        immediateSteps: ['Use a chest harness instead of neck collar to relieve trachea pressure', 'Run a hot bathroom shower and let pet breathe steam for 10 minutes', 'Book clinical exam for cough suppressants or antibiotics']
+      }
+    ]
+  },
+  {
+    id: 'mobility',
+    label: 'Limping & Musculoskeletal',
+    icon: 'Footprints',
+    symptoms: [
+      {
+        id: 'non_weight_bearing',
+        name: 'Sudden Complete Inability to Walk / Limping',
+        urgency: 'vet_soon',
+        redFlags: ['Limb dangling at unnatural angle (suspected fracture)', 'Loss of deep pain sensation in toes', 'Paralysis of hind legs (Intervertebral Disc Disease / IVDD in Dachshunds/Frenchies)'],
+        advice: 'If back legs are paralyzed or pet cannot stand, treat as acute neurosurgical emergency (rush to neurologist ER within 12 hours).',
+        immediateSteps: ['Strict crate rest — do not allow stairs or jumping', 'Support belly with a rolled towel sling to go outside for bathroom', 'Do NEVER give human Ibuprofen, Tylenol, or Aspirin (toxic to pets)']
+      }
+    ]
+  },
+  {
+    id: 'eyes_ears',
+    label: 'Eyes, Ears & Head',
+    icon: 'Sparkles',
+    symptoms: [
+      {
+        id: 'eye_squinting',
+        name: 'Squinting, Pawing at Eye, or Cloudy Cornea',
+        urgency: 'vet_soon',
+        redFlags: ['Eye bulging forward (proptosis)', 'Visible scratch, corneal ulcer, or yellow purulent discharge', 'Unequal pupil sizes'],
+        advice: 'Eyes deteriorate rapidly. A corneal scratch can ulcerate and rupture within 24-48 hours if left untreated.',
+        immediateSteps: ['Put an Elizabethan cone collar on pet to prevent clawing', 'Flush gently with sterile saline eyewash (NOT human redness drops like Visine)', 'Seek veterinary fluorescein stain check today']
+      },
+      {
+        id: 'head_shaking',
+        name: 'Vigorous Head Shaking & Ear Scratching',
+        urgency: 'monitor',
+        redFlags: ['Ear flap swollen like a pillow (aural hematoma)', 'Loss of balance, head tilt, or walking in circles (inner ear/vestibular issue)'],
+        advice: 'Usually ear mites, yeast, or bacterial otitis externa. Clean ear canal gently with pet antiseptic flush and schedule routine vet visit.',
+        immediateSteps: ['Do not stick Q-tips down into ear canal', 'Note whether odor is sweet/corn-chip (yeast) or sour (bacteria)', 'Schedule vet exam for ear cytology slide']
+      }
+    ]
+  }
+];
+
+// ============================================================================
+// Daily Care & Routine Trackers (Feeding, Meds, Walks & Hydration)
+// ============================================================================
+export const initialDailyRoutines = {
+  'pet-1': {
+    feeding: [
+      { id: 'f-1', meal: 'Morning Breakfast', time: '07:30 AM', portion: '1.25 cups', food: 'Royal Canin Adult Golden', completed: true, timestamp: '07:42 AM' },
+      { id: 'f-2', meal: 'Evening Dinner', time: '06:30 PM', portion: '1.25 cups', food: 'Royal Canin Adult Golden + Bone Broth topper', completed: false }
+    ],
+    medications: [
+      { id: 'm-1', name: 'Apoquel (Oclacitinib)', dosage: '16mg', schedule: 'Morning with breakfast', taken: true, streak: 14, notes: 'For seasonal pollen allergy' },
+      { id: 'm-2', name: 'Dasuquin Joint Chews', dosage: '1 chew', schedule: 'Evening with dinner', taken: false, streak: 28, notes: 'Glucosamine & chondroitin support' }
+    ],
+    walks: [
+      { id: 'w-1', time: '07:15 AM', duration: '35 mins', distance: '2.4 km', potty: 'Both (Pee & Poop)', notes: 'Played fetch at the park' },
+      { id: 'w-2', time: '01:00 PM', duration: '15 mins', distance: '0.9 km', potty: 'Pee only', notes: 'Midday sunny stroll' }
+    ],
+    targetWalks: 3,
+    targetDistanceKm: 4.5,
+    hydration: { bowlsRefreshed: true, lastRefillTime: '08:00 AM' }
+  },
+  'pet-2': {
+    feeding: [
+      { id: 'f-201', meal: 'Morning Wet Pouch', time: '08:00 AM', portion: '1 pouch (85g)', food: "Hill's Science Diet Hairball Wet", completed: true, timestamp: '08:05 AM' },
+      { id: 'f-202', meal: 'Evening Kibble', time: '07:00 PM', portion: '1/2 cup', food: "Hill's Science Diet Indoor Hairball Dry", completed: false }
+    ],
+    medications: [
+      { id: 'm-201', name: 'Optixcare L-Lysine Gel', dosage: '0.5 cm ribbon', schedule: 'Twice daily', taken: true, streak: 9, notes: 'Tear duct immunity' }
+    ],
+    walks: [
+      { id: 'w-201', time: '11:00 AM', duration: '20 mins', distance: '0.3 km', potty: 'Litter box clean', notes: 'Laser pointer & feather wand sprints' }
+    ],
+    targetWalks: 1,
+    targetDistanceKm: 0.5,
+    hydration: { bowlsRefreshed: true, lastRefillTime: '08:15 AM' }
+  },
+  'pet-3': {
+    feeding: [
+      { id: 'f-301', meal: 'Morning Breakfast', time: '07:00 AM', portion: '1 cup', food: 'Purina Pro Plan Sensitive Salmon', completed: true, timestamp: '07:15 AM' },
+      { id: 'f-302', meal: 'Evening Dinner', time: '06:00 PM', portion: '1 cup', food: 'Purina Pro Plan Sensitive Salmon', completed: false }
+    ],
+    medications: [
+      { id: 'm-301', name: 'Probiotic Powder (FortiFlora)', dosage: '1 sachet', schedule: 'Mixed into dinner', taken: false, streak: 6, notes: 'Sensitive stomach gut balance' }
+    ],
+    walks: [
+      { id: 'w-301', time: '07:45 AM', duration: '25 mins', distance: '1.4 km', potty: 'Both (Pee & Poop)', notes: 'Cool morning walk before pavement heats up' }
+    ],
+    targetWalks: 2,
+    targetDistanceKm: 2.5,
+    hydration: { bowlsRefreshed: true, lastRefillTime: '07:20 AM' }
+  },
+  'pet-4': {
+    feeding: [
+      { id: 'f-401', meal: 'Morning Harrison\'s Pellets', time: '08:30 AM', portion: '2 tbsp', food: 'Harrison\'s Super Fine Pellets', completed: true, timestamp: '08:35 AM' },
+      { id: 'f-402', meal: 'Afternoon Fresh Treat', time: '02:00 PM', portion: '1 slice', food: 'Organic Papaya & Bell Pepper seeds', completed: true, timestamp: '02:10 PM' }
+    ],
+    medications: [],
+    walks: [
+      { id: 'w-401', time: '10:00 AM', duration: '45 mins', distance: '0 km', potty: 'Liner checked', notes: 'Supervised out-of-cage free flight in living room' }
+    ],
+    targetWalks: 1,
+    targetDistanceKm: 0,
+    hydration: { bowlsRefreshed: true, lastRefillTime: '08:30 AM' }
+  }
+};
+
+// ============================================================================
+// Grooming & Preventative Hygiene Tracking
+// ============================================================================
+export const initialGrooming = {
+  'pet-1': [
+    { id: 'gr-1', title: 'Nail Clipping & Grinding', intervalDays: 21, lastDone: '2026-10-20', nextDue: '2026-11-10', category: 'Nails', notes: 'Keep quick visible under bright light' },
+    { id: 'gr-2', title: 'Ear Canal Wipe & Flush', intervalDays: 14, lastDone: '2026-10-28', nextDue: '2026-11-11', category: 'Ears', notes: 'Check for yeast scent or redness' },
+    { id: 'gr-3', title: 'Teeth Brushing with Enzymatic Paste', intervalDays: 2, lastDone: '2026-11-02', nextDue: '2026-11-04', category: 'Dental', notes: 'Poultry flavor enzymatic gel' },
+    { id: 'gr-4', title: 'Undercoat De-shedding & Warm Bath', intervalDays: 28, lastDone: '2026-10-14', nextDue: '2026-11-11', category: 'Coat', notes: 'High-velocity blow dry for dead fur' },
+    { id: 'gr-5', title: 'NexGard Flea & Tick Monthly Chew', intervalDays: 30, lastDone: '2026-10-12', nextDue: '2026-11-11', category: 'Parasite', notes: 'Chewable tablet with meal' }
+  ],
+  'pet-2': [
+    { id: 'gr-201', title: 'Facial Folds & Tear Duct Saline Wipe', intervalDays: 1, lastDone: '2026-11-03', nextDue: '2026-11-04', category: 'Eyes', notes: 'Prevents copper tear staining' },
+    { id: 'gr-202', title: 'Full Coat Slicker Comb-Out', intervalDays: 1, lastDone: '2026-11-02', nextDue: '2026-11-03', category: 'Coat', notes: 'Prevents armpit & belly mats' },
+    { id: 'gr-203', title: 'Front Claw Trim', intervalDays: 21, lastDone: '2026-10-18', nextDue: '2026-11-08', category: 'Nails', notes: 'Cat nail clippers only' }
+  ],
+  'pet-3': [
+    { id: 'gr-301', title: 'Facial Wrinkle Antiseptic Balm', intervalDays: 2, lastDone: '2026-11-02', nextDue: '2026-11-04', category: 'Skin', notes: 'Keep skin folds clean & dry' },
+    { id: 'gr-302', title: 'Nose Leather & Paw Butter', intervalDays: 7, lastDone: '2026-10-31', nextDue: '2026-11-07', category: 'Paws', notes: 'Prevents hyperkeratosis crust' },
+    { id: 'gr-303', title: 'Ear Canal Disinfection', intervalDays: 14, lastDone: '2026-10-25', nextDue: '2026-11-08', category: 'Ears', notes: 'Bat ears prone to wax buildup' }
+  ],
+  'pet-4': [
+    { id: 'gr-401', title: 'Warm Water Feather Mist Shower', intervalDays: 2, lastDone: '2026-11-02', nextDue: '2026-11-04', category: 'Feathers', notes: 'Encourages natural preening' },
+    { id: 'gr-402', title: 'Beak Condition Check & Cuttlebone', intervalDays: 30, lastDone: '2026-10-15', nextDue: '2026-11-14', category: 'Beak', notes: 'Natural calcium wear' }
+  ]
+};
+
+// ============================================================================
+// Comprehensive Pet Toxic vs Safe Foods Database
+// ============================================================================
+export const toxicFoodDatabase = [
+  {
+    name: 'Xylitol (Birch Sweetener)',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Dogs (Extremely Fatal)',
+    category: 'Sweets & Additives',
+    description: 'Found in sugar-free gum, peanut butter, syrups, and baked goods. Causes instant massive insulin surge, hypoglycemic collapse, and acute liver failure.',
+    symptoms: 'Vomiting, loss of coordination, seizures, collapse within 30-60 mins.',
+    action: 'Rush to Emergency ER immediately. Induce emesis ONLY under vet direction.'
+  },
+  {
+    name: 'Dark Chocolate & Cocoa',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Sweets & Additives',
+    description: 'Contains theobromine and caffeine. Dogs cannot metabolize methylxanthines, leading to cardiac arrhythmia and neurotoxicity.',
+    symptoms: 'Extreme panting, hyperactivity, vomiting, rapid irregular heartbeat, seizures.',
+    action: 'ER emergency triage. Save package wrapper to calculate exact theobromine dose.'
+  },
+  {
+    name: 'Grapes & Raisins',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Dogs',
+    category: 'Fruits',
+    description: 'Tartaric acid content causes unpredictable idiosyncratic acute renal failure. Even a single raisin can cause lethal toxicity in sensitive canines.',
+    symptoms: 'Lethargy, abdominal pain, vomiting, cessation of urination (anuria).',
+    action: 'Immediate veterinary fluid diuresis within 2 hours of ingestion.'
+  },
+  {
+    name: 'Lilies (All Varieties)',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Cats (100% Fatal Threat)',
+    category: 'Plants & Flora',
+    description: 'Even licking pollen grains or drinking flower vase water triggers fatal feline kidney failure in 36-72 hours.',
+    symptoms: 'Drooling, vomiting, loss of appetite, acute dehydration, kidney failure.',
+    action: 'Rush cat to 24/7 ER immediately for aggressive 48-hour IV fluid therapy.'
+  },
+  {
+    name: 'Onions, Garlic & Chives',
+    safety: 'Deadly Toxic',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Vegetables & Seasonings',
+    description: 'Thiosulfates and disulfides destroy red blood cells (hemolytic anemia, Heinz body formation). Powdered forms are 5x more concentrated.',
+    symptoms: 'Pale or jaundiced gums, dark orange/red urine, weakness, rapid breathing.',
+    action: 'Contact veterinary clinic immediately. Blood transfusion may be required.'
+  },
+  {
+    name: 'Macadamia Nuts',
+    safety: 'High Hazard',
+    speciesRisk: 'Dogs',
+    category: 'Nuts & Seeds',
+    description: 'Unknown toxin targets canine nervous and neuromuscular systems.',
+    symptoms: 'Hind leg weakness, inability to stand, tremors, high fever, joint swelling.',
+    action: 'Call emergency vet. Symptom management with muscle relaxants and IV fluids.'
+  },
+  {
+    name: 'Cooked Bones (Poultry / Steak)',
+    safety: 'High Hazard',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Meats & Bones',
+    description: 'Cooked bones become brittle and splinter into needle-sharp shards that pierce the stomach, intestines, or lodge in the esophagus.',
+    symptoms: 'Choking, retching, bloody stool, acute peritonitis, whimpering.',
+    action: 'Do NOT induce vomiting (shards lacerate on way back up). Call ER for x-ray.'
+  },
+  {
+    name: 'Avocado',
+    safety: 'Moderate Hazard',
+    speciesRisk: 'Birds (Fatal), Dogs (Pit Choking)',
+    category: 'Fruits',
+    description: 'Contains persin, a fungicidal toxin harmless to humans but lethal to birds (cardiac necrosis). In dogs, large pit poses acute intestinal obstruction risk.',
+    symptoms: 'Birds: Respiratory distress, heart failure. Dogs: Intestinal blockage.',
+    action: 'Never feed avocado to birds. Watch for blockage symptoms in dogs.'
+  },
+  {
+    name: 'Dairy / Cow Milk',
+    safety: 'Caution',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Dairy',
+    description: 'Most adult dogs and cats are lactose intolerant. High lactose causes acute gastrointestinal distress and bloating.',
+    symptoms: 'Soft stool, diarrhea, flatulence, abdominal rumbling.',
+    action: 'Feed lactose-free goat milk or pet-formulated probiotic yogurt only.'
+  },
+  {
+    name: 'Bacon & High-Fat Scraps',
+    safety: 'Caution',
+    speciesRisk: 'Dogs',
+    category: 'Meats & Bones',
+    description: 'Excess dietary fat triggers acute pancreatitis — an agonizing, life-threatening inflammation of the digestive enzymes.',
+    symptoms: 'Severe hunching ("prayer pose"), severe abdominal pain, projectile vomiting.',
+    action: 'Avoid table scraps. Seek vet care if hunching and vomiting occur.'
+  },
+  {
+    name: 'Fresh Blueberries',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs, Cats & Birds',
+    category: 'Fruits',
+    description: 'Superfood packed with antioxidants (anthocyanins), vitamin C, and fiber. Excellent low-calorie reward treats.',
+    symptoms: 'None when fed in moderation (10% daily caloric limit).',
+    action: 'Great frozen for summer treats or training rewards.'
+  },
+  {
+    name: 'Plain Pumpkin (Puree)',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Vegetables & Seasonings',
+    description: 'Rich in soluble fiber and beta carotene. Clinically recommended by vets to normalize both mild diarrhea and constipation.',
+    symptoms: 'Helps firm stool and soothe stomach lining.',
+    action: 'Use 100% pure canned pumpkin (NOT pumpkin pie spice mix).'
+  },
+  {
+    name: 'Cooked Salmon & Fish Oil',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs & Cats',
+    category: 'Meats & Bones',
+    description: 'Loaded with EPA/DHA Omega-3 fatty acids for joint lubrication, glossy fur, and heart support. Must be plain, unseasoned, and thoroughly cooked.',
+    symptoms: 'Promotes healthy coat and reduces skin allergies.',
+    action: 'Never feed raw salmon (risk of salmon poisoning flukes).'
+  },
+  {
+    name: 'Crunchy Carrots',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs & Birds',
+    category: 'Vegetables & Seasonings',
+    description: 'Low-calorie, rich in vitamin A, and provides natural mechanical tartar scrubbing for teeth when gnawed raw.',
+    symptoms: 'Zero toxicity, excellent chewing enrichment.',
+    action: 'Cut into bite-sized chunks for smaller dogs to prevent choking.'
+  },
+  {
+    name: 'Seedless Watermelon',
+    safety: 'Safe & Healthy',
+    speciesRisk: 'Dogs & Birds',
+    category: 'Fruits',
+    description: '92% water with potassium, lycopene, and vitamin A. Superb for hot day hydration.',
+    symptoms: 'Refreshing hydration.',
+    action: 'Remove all black seeds and rind (which can cause intestinal blockage).'
+  }
+];
+
+// ============================================================================
+// Interactive Symptom Triage Clinical Decision Engine
+// ============================================================================
+export const symptomTriageCategories = [
+  {
+    id: 'digestive',
+    label: 'Digestive & Stomach',
+    icon: 'Soup',
+    symptoms: [
+      {
+        id: 'vomiting_repeated',
+        name: 'Repeated Vomiting (>2 times in 6 hours)',
+        urgency: 'emergency',
+        redFlags: ['Unproductive retching with bloated tight abdomen (suspected GDV / bloat)', 'Vomiting blood or coffee-ground substance', 'Extreme lethargy or unable to stand'],
+        advice: 'Withhold food immediately. Continuous vomiting risks fatal dehydration and electrolyte collapse. Transport to 24/7 ER.',
+        immediateSteps: ['Check gum color: healthy is salmon pink, pale/white indicates shock', 'Keep head low during transport to prevent aspiration pneumonia', 'Do not administer human anti-emetics']
+      },
+      {
+        id: 'mild_diarrhea',
+        name: 'Mild Loose Stool (Eating & drinking normally)',
+        urgency: 'monitor',
+        redFlags: ['Black tarry stool (melena) or frank red blood', 'Pet becomes dull, feverish, or refuses water', 'Persists longer than 48 hours'],
+        advice: 'Likely dietary indiscretion or mild stress. Feed bland diet (boiled chicken breast and plain white rice or pumpkin) for 24-48 hours.',
+        immediateSteps: ['Ensure unlimited fresh cool water to avoid dehydration', 'Add a sachet of pet probiotics to food', 'Collect a clean stool sample in a ziplock bag if vet visit is needed']
+      },
+      {
+        id: 'foreign_ingestion',
+        name: 'Swallowed Inedible Object (Socks, Toys, String)',
+        urgency: 'vet_soon',
+        redFlags: ['Linear foreign body (strings/yarn in cats) — NEVER pull string from mouth or rectum!', 'Abdominal pain upon light touch', 'Vomiting up water immediately after drinking'],
+        advice: 'Contact vet within 2-4 hours. Endoscopy can retrieve objects before they pass into lower intestines where surgery is required.',
+        immediateSteps: ['Do not induce vomiting if object is sharp, caustic, or linear', 'Note exact time and description of item ingested', 'Call clinic ahead so x-ray suite can be prepped']
+      }
+    ]
+  },
+  {
+    id: 'respiratory',
+    label: 'Breathing & Coughing',
+    icon: 'Activity',
+    symptoms: [
+      {
+        id: 'open_mouth_breathing',
+        name: 'Cats Open-Mouth Breathing / Canine Gasping',
+        urgency: 'emergency',
+        redFlags: ['Cats NEVER normally pant or breathe with mouth open (critical respiratory distress)', 'Blue, purple, or gray tongue and gums (cyanosis)', 'Flared nostrils with heavy stomach movement'],
+        advice: 'LIFE-THREATENING EMERGENCY. Oxygen starvation occurs rapidly. Transport pet immediately in a cool, quiet vehicle.',
+        immediateSteps: ['Keep pet as calm as possible (stress worsens airway collapse)', 'Run vehicle AC at full blast', 'Call the emergency trauma center while en route so oxygen chamber is warm and ready']
+      },
+      {
+        id: 'kennel_cough',
+        name: 'Honking Cough after Boarding or Dog Park',
+        urgency: 'vet_soon',
+        redFlags: ['Pet becomes lethargic or develops high fever (>103°F)', 'Yellow/green nasal discharge or crackling breath sounds (secondary pneumonia)'],
+        advice: 'Common canine infectious tracheobronchitis (Kennel Cough). Isolate from other dogs immediately to prevent contagion.',
+        immediateSteps: ['Use a chest harness instead of neck collar to relieve trachea pressure', 'Run a hot bathroom shower and let pet breathe steam for 10 minutes', 'Book clinical exam for cough suppressants or antibiotics']
+      }
+    ]
+  },
+  {
+    id: 'mobility',
+    label: 'Limping & Musculoskeletal',
+    icon: 'Footprints',
+    symptoms: [
+      {
+        id: 'non_weight_bearing',
+        name: 'Sudden Complete Inability to Walk / Limping',
+        urgency: 'vet_soon',
+        redFlags: ['Limb dangling at unnatural angle (suspected fracture)', 'Loss of deep pain sensation in toes', 'Paralysis of hind legs (Intervertebral Disc Disease / IVDD in Dachshunds/Frenchies)'],
+        advice: 'If back legs are paralyzed or pet cannot stand, treat as acute neurosurgical emergency (rush to neurologist ER within 12 hours).',
+        immediateSteps: ['Strict crate rest — do not allow stairs or jumping', 'Support belly with a rolled towel sling to go outside for bathroom', 'Do NEVER give human Ibuprofen, Tylenol, or Aspirin (toxic to pets)']
+      }
+    ]
+  },
+  {
+    id: 'eyes_ears',
+    label: 'Eyes, Ears & Head',
+    icon: 'Sparkles',
+    symptoms: [
+      {
+        id: 'eye_squinting',
+        name: 'Squinting, Pawing at Eye, or Cloudy Cornea',
+        urgency: 'vet_soon',
+        redFlags: ['Eye bulging forward (proptosis)', 'Visible scratch, corneal ulcer, or yellow purulent discharge', 'Unequal pupil sizes'],
+        advice: 'Eyes deteriorate rapidly. A corneal scratch can ulcerate and rupture within 24-48 hours if left untreated.',
+        immediateSteps: ['Put an Elizabethan cone collar on pet to prevent clawing', 'Flush gently with sterile saline eyewash (NOT human redness drops like Visine)', 'Seek veterinary fluorescein stain check today']
+      },
+      {
+        id: 'head_shaking',
+        name: 'Vigorous Head Shaking & Ear Scratching',
+        urgency: 'monitor',
+        redFlags: ['Ear flap swollen like a pillow (aural hematoma)', 'Loss of balance, head tilt, or walking in circles (inner ear/vestibular issue)'],
+        advice: 'Usually ear mites, yeast, or bacterial otitis externa. Clean ear canal gently with pet antiseptic flush and schedule routine vet visit.',
+        immediateSteps: ['Do not stick Q-tips down into ear canal', 'Note whether odor is sweet/corn-chip (yeast) or sour (bacteria)', 'Schedule vet exam for ear cytology slide']
+      }
+    ]
+  }
+];
+
